@@ -1,0 +1,12 @@
+- repo: nsgo-dev/nsgo
+  en: I added WOFF2 font decoding and made it possible to generate app icons from SVGs in Go.
+  zh: 我为这个原生 UI 引擎加入了 WOFF2 字体解码，让 Go 程序也能把 SVG 渲染成应用图标。
+- repo: can1357/oh-my-pi
+  en: I fixed keyboard focus in full-screen extensions and kept the cursor visible while users approve tool calls.
+  zh: 我修复了全屏扩展丢失键盘焦点的问题，也让用户审批工具调用时仍能看见输入光标。
+- repo: DeepanshuMishraa/leaf
+  en: I added paragraph bookmarks to the terminal reader and cross-file search with highlighting in the diff view.
+  zh: 我为这款终端阅读器加上了段落书签，还支持在差异视图中跨文件搜索并高亮匹配文本。
+- repo: stencil-hq/ovnfs
+  en: I fixed snapshots of nested Git repositories and added an ID check so a reused name can’t lead to the wrong checkout being removed.
+  zh: 我修复了嵌套 Git 仓库的快照问题，并在删除前校验检出 ID，避免名称复用时误删新的工作副本。

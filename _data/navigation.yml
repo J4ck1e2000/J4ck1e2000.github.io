@@ -1,0 +1,19 @@
+zh:
+  - title: 开源贡献
+    short: 开源
+    anchor: contributions
+  - title: 关于我
+    short: 关于
+    anchor: about-me
+  - title: 联系我
+    short: 联系
+    anchor: contact
+
+en:
+  - title: Open source
+    short: Work
+    anchor: contributions
+  - title: About
+    anchor: about-me
+  - title: Contact
+    anchor: contact

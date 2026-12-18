@@ -1,0 +1,129 @@
+repo,number,title,merged
+can1357/oh-my-pi,23275,fix(ai): handle null refresh tokens on pinned OAuth credentials,2026-12-18T01:56:36Z
+can1357/oh-my-pi,23273,fix(coding-agent): keep keyboard focus on fullscreen extension views,2026-12-18T01:56:36Z
+nsgo-dev/nsgo,4773,fix(plot): update marks and scales in the same frame,2026-12-17T00:49:36Z
+nsgo-dev/nsgo,4772,fix(web): tear down Liquid Glass before app cleanup removes iframes,2026-12-16T13:19:06Z
+nsgo-dev/nsgo,4771,fix(macos): restore modal focus only to native views,2026-12-16T12:03:48Z
+nsgo-dev/nsgo,4702,test(core): guard against new reverse subsystem references,2026-12-16T05:16:26Z
+nsgo-dev/nsgo,4703,feat(core): decode WOFF2 fonts in RegisterFont,2026-12-15T15:12:25Z
+nsgo-dev/nsgo,4701,feat(image/svg): rasterize SVG app icons from Go generators,2026-12-15T14:14:44Z
+nsgo-dev/nsgo,4700,test(cli): declare all chart targets in the registry fixture,2026-12-15T14:14:28Z
+nsgo-dev/nsgo,4699,fix(android): translate 0.5 runtime events for back navigation,2026-12-15T13:06:45Z
+can1357/oh-my-pi,22115,fix(tui): keep the composer caret visible during tool approval,2026-12-14T16:40:50Z
+nsgo-dev/nsgo,4463,fix(core): prevent cleanup registrations from outliving their scope,2026-12-13T19:26:30Z
+nsgo-dev/nsgo,4462,fix(driver): deliver queued service messages in registration order,2026-12-13T18:41:12Z
+nsgo-dev/nsgo,4460,fix(imageload): honor cache restrictions after image revalidation,2026-12-13T17:44:31Z
+nsgo-dev/nsgo,4461,fix(engine): preserve state ordering across ResizeAndWait fences,2026-12-13T17:09:20Z
+nsgo-dev/nsgo,4464,fix(driver): let canceled background tasks leave the queue,2026-12-13T17:01:45Z
+nsgo-dev/nsgo,4443,fix(ui): normalize failed Stepper states and selection,2026-12-13T16:35:09Z
+nsgo-dev/nsgo,4444,fix(core): keep disposing children after a cleanup removes siblings,2026-12-13T15:10:48Z
+nsgo-dev/nsgo,4447,fix(apple): bound synchronous key decisions on the main thread,2026-12-13T15:10:44Z
+nsgo-dev/nsgo,4446,fix(gpu): deliver pipelined readbacks on the waiting goroutine,2026-12-13T15:10:26Z
+nsgo-dev/nsgo,4445,fix(gpu): allow renderer queries from synchronous frame hooks,2026-12-13T15:10:14Z
+nsgo-dev/nsgo,4226,fix(android): deliver control batches to the detached primary view,2026-12-13T13:40:56Z
+nsgo-dev/nsgo,4225,fix(windows): preserve controlled input values through IME caret updates,2026-12-13T13:19:16Z
+nsgo-dev/nsgo,4229,fix(macos): report held mouse buttons during scripted hover,2026-12-13T13:01:21Z
+nsgo-dev/nsgo,4227,test(terminal): guard Linux drags against spurious focus reports,2026-12-13T11:40:56Z
+nsgo-dev/nsgo,4364,fix(editor): highlight Unicode completions at original rune boundaries,2026-12-13T08:29:59Z
+nsgo-dev/nsgo,4362,fix(richeditor): preserve escaped Markdown text across saves,2026-12-13T06:18:56Z
+nsgo-dev/nsgo,4361,fix(richeditor): keep typing at the replacement caret after a selection,2026-12-13T04:43:44Z
+nsgo-dev/nsgo,4363,fix(richeditor): preserve backticks in Markdown code spans and blocks,2026-12-13T04:42:13Z
+nsgo-dev/nsgo,4360,fix(editor): preserve text when typing after a multibyte character,2026-12-13T04:41:50Z
+DeepanshuMishraa/leaf,169,feat(diff): Find and highlight text across files,2026-12-12T16:51:32Z
+nsgo-dev/nsgo,4147,fix(linux): use GTK symbolic window control icons,2026-12-11T11:37:24Z
+nsgo-dev/nsgo,4146,fix(macos): resolve scroll bar accessibility frames on demand,2026-12-11T11:37:20Z
+nsgo-dev/nsgo,3739,feat(web): configure the static page title separately,2026-12-10T13:02:08Z
+nsgo-dev/nsgo,3741,fix(nsgotest): run app scope cleanup after target tests,2026-12-10T12:49:41Z
+nsgo-dev/nsgo,3740,fix(web): use launch backgrounds for pinned theme colors,2026-12-10T12:49:36Z
+nsgo-dev/nsgo,3738,feat(web): ship fixed-path public files,2026-12-10T12:49:31Z
+nsgo-dev/nsgo,3737,fix(windows): reject software adapters for headless GPU rendering,2026-12-10T12:49:26Z
+nsgo-dev/nsgo,3561,chore(go): raise the Go floor to 1.27.5,2026-12-09T06:28:20Z
+nsgo-dev/nsgo,3439,perf(gpu): reuse software shader aggregate locals,2026-12-09T04:50:20Z
+nsgo-dev/nsgo,3562,feat(macos): let glass windows use native inactive appearance,2026-12-09T04:41:34Z
+nsgo-dev/nsgo,3438,fix(audio): keep crossfades at equal power through stalls,2026-12-09T03:54:54Z
+nsgo-dev/nsgo,3565,fix(ios): let nested zoom drags page at the edges,2026-12-09T03:54:44Z
+nsgo-dev/nsgo,3564,fix(windows): pace the clock for capped animations,2026-12-09T03:53:41Z
+nsgo-dev/nsgo,3563,docs(changelog): explain the TSX migration from v0.5.0,2026-12-09T03:52:24Z
+nsgo-dev/nsgo,3365,fix(nsgotest): keep automation alive after startup permission checks,2026-12-08T03:15:44Z
+nsgo-dev/nsgo,3363,fix(cli): honor -timeout in headless tests,2026-12-08T03:00:27Z
+nsgo-dev/nsgo,3364,fix(gpu): give WGSL pipelines a larger source limit,2026-12-08T03:00:18Z
+nsgo-dev/nsgo,3278,docs(core): show how to look up a key from a bundle scope,2026-12-07T17:42:01Z
+nsgo-dev/nsgo,3276,fix(nsgotest): retain canvas snapshots across redraws,2026-12-07T08:31:55Z
+nsgo-dev/nsgo,3274,fix(ios): keep controls reachable on titled navigation pages,2026-12-07T08:18:20Z
+nsgo-dev/nsgo,3275,fix(keys): preserve literal plus in shortcuts,2026-12-07T07:49:59Z
+nsgo-dev/nsgo,3258,fix(cli): reject cgo runtime stubs on pure Go targets,2026-12-07T04:11:45Z
+nsgo-dev/nsgo,3259,fix(nsgotest): preserve native environment when setting the bar edge,2026-12-07T03:13:48Z
+DeepanshuMishraa/leaf,140,feat(reader): Bookmark paragraphs in continuous documents,2026-12-06T09:04:38Z
+DeepanshuMishraa/leaf,139,fix(board): Preserve local edits on save conflicts,2026-12-06T08:53:42Z
+DeepanshuMishraa/leaf,138,fix(pr): Load all GitHub line comments,2026-12-06T08:37:07Z
+nsgo-dev/nsgo,3257,fix(terminal): keep control keys in the focused terminal,2026-12-06T06:57:42Z
+nsgo-dev/nsgo,3260,fix(core): update held key names and positions together,2026-12-06T02:41:27Z
+nsgo-dev/nsgo,3256,fix(gpu): evaluate WGSL bitwise complement in software,2026-12-05T18:00:14Z
+nsgo-dev/nsgo,3128,fix(nsgotest): service the macOS main queue in headless tests,2026-12-04T08:53:35Z
+nsgo-dev/nsgo,3127,fix(cli): warn when games target mini programs,2026-12-04T08:53:30Z
+nsgo-dev/nsgo,3126,fix(cli): stop headless browsers when their test owner exits,2026-12-04T06:32:36Z
+nsgo-dev/nsgo,3125,fix(gpu): honor WGSL pipeline entry points,2026-12-04T06:14:27Z
+nsgo-dev/nsgo,3124,fix(nsgotest): preserve target settings for partial environment options,2026-12-04T06:14:24Z
+nsgo-dev/nsgo,3000,fix(ui): bind Select placeholders to locale changes,2026-12-03T14:25:14Z
+nsgo-dev/nsgo,2999,fix(ui): allow icon buttons without an action,2026-12-03T13:31:51Z
+nsgo-dev/nsgo,2998,fix(macos): ignore desktop focus changes in native panel tests,2026-12-03T12:10:08Z
+nsgo-dev/nsgo,2997,fix(desktop): expose the existing main window on Windows and Linux,2026-12-03T11:30:41Z
+DeepanshuMishraa/leaf,125,fix(csv): Preserve trailing empty columns when saving,2026-12-03T10:38:20Z
+nsgo-dev/nsgo,2965,fix(i18n): reject unimportable internal catalog overrides,2026-12-03T06:45:11Z
+nsgo-dev/nsgo,2996,fix(nsgotest): match bare names that look like selector prefixes,2026-12-03T06:12:37Z
+nsgo-dev/nsgo,2967,fix(core): make scope disposal reads race-free,2026-12-03T04:06:01Z
+nsgo-dev/nsgo,2966,fix(web): ship DOM and atlas helpers as static JavaScript,2026-12-03T02:18:41Z
+nsgo-dev/nsgo,2964,fix(macos): handle surface closure during screenshots,2026-12-02T18:27:28Z
+nsgo-dev/nsgo,2963,fix(web): apply runtime styles under strict CSP,2026-12-02T17:27:07Z
+can1357/oh-my-pi,21418,fix(eval): preserve PROTO_HOME for Python interpreters,2026-12-02T15:10:48Z
+can1357/oh-my-pi,21417,fix(acp): report terminal provider failures,2026-12-02T15:10:48Z
+can1357/oh-my-pi,21416,fix(robomp): bound recovery of interrupted deliveries,2026-12-02T15:10:48Z
+can1357/oh-my-pi,21145,fix(coding-agent): resume quota-paused advisors when credentials recover,2026-12-02T15:10:48Z
+can1357/oh-my-pi,21144,fix(coding-agent): guard unresolved advisor model selections,2026-12-02T13:30:51Z
+can1357/oh-my-pi,21143,fix(coding-agent): settle pause while vibe waits on paused workers,2026-12-02T13:07:28Z
+can1357/oh-my-pi,21141,fix(browser): detect refused Chromium input actions,2026-12-02T13:07:28Z
+DeepanshuMishraa/leaf,109,Fix CSV delimiter detection for quoted fields,2026-12-01T16:49:00Z
+nsgo-dev/nsgo,2784,fix(core): blur an editor when its tab is hidden,2026-12-01T11:35:00Z
+nsgo-dev/nsgo,2857,fix(macos): allow accessory app windows to enter full screen,2026-12-01T10:33:09Z
+nsgo-dev/nsgo,2859,fix(canvas): skip negative ellipse and arc radii,2026-12-01T10:32:19Z
+nsgo-dev/nsgo,2858,fix(apple): preserve the user's per-app language,2026-12-01T10:25:00Z
+nsgo-dev/nsgo,2856,fix(cli): make Go license notices reproducible across toolchain layouts,2026-12-01T10:23:50Z
+nsgo-dev/nsgo,2860,fix(cli): retry transient pinned downloads and support offline caching,2026-12-01T10:22:21Z
+nsgo-dev/nsgo,2783,fix(nsgotest): bound headless settling under continuous posts,2026-12-01T09:35:20Z
+nsgo-dev/nsgo,2785,fix(nsgotest): stop point presses at pointer-blocking overlays,2026-12-01T09:35:14Z
+can1357/oh-my-pi,21142,fix(mnemopi): preserve raw evidence in sleep consolidation,2026-12-01T00:58:52Z
+stencil-hq/ovnfs,123,fix(base): freeze nested Git state in virtual local snapshots,2026-11-30T14:49:49Z
+stencil-hq/ovnfs,114,fix(checkout): guard removal by checkout ID,2026-11-30T14:49:49Z
+can1357/oh-my-pi,20459,fix(lsp): report TypeScript server exits and recover on reload,2026-11-30T12:44:09Z
+nsgo-dev/nsgo,2782,fix(cli): keep unsafe resources out of app packages,2026-11-30T12:37:52Z
+DeepanshuMishraa/leaf,98,feat(diff): Wrap long code lines,2026-11-30T08:41:14Z
+nsgo-dev/nsgo,2705,feat(core): expose process start time,2026-11-29T12:42:10Z
+nsgo-dev/nsgo,2709,feat(publish): support staged Google Play rollouts,2026-11-29T11:46:50Z
+nsgo-dev/nsgo,2707,fix(macos): ask before closing the last window,2026-11-29T10:53:35Z
+nsgo-dev/nsgo,2706,feat(cli): support release-only build tags,2026-11-28T07:48:10Z
+nsgo-dev/nsgo,2708,fix(web): report storage failures and support IndexedDB,2026-11-28T07:47:34Z
+nsgo-dev/nsgo,2493,fix(cli): report dependency translation gaps by key,2026-11-26T09:12:39Z
+nsgo-dev/nsgo,2491,fix(automation): let app tools reply after graph work,2026-11-26T09:12:32Z
+nsgo-dev/nsgo,2450,fix(windows): bind WGSL render storage as raw D3D11 views,2026-11-26T06:11:19Z
+nsgo-dev/nsgo,2451,fix(gpu): preserve natural WGSL uniform sizes on Metal and software,2026-11-26T06:11:15Z
+nsgo-dev/nsgo,2452,fix(ci): give the first iPad multi-scene test its own deadline,2026-11-26T06:11:10Z
+nsgo-dev/nsgo,2323,fix(android): keep overflow probes from stealing touches,2026-11-26T00:40:17Z
+nsgo-dev/nsgo,2330,fix(desktop): respect app arguments when opening launch files,2026-11-26T00:16:55Z
+nsgo-dev/nsgo,2331,fix(ui): separate number input precision from step size,2026-11-25T12:17:26Z
+nsgo-dev/nsgo,2329,fix(nsgotest): release physical keys on window blur,2026-11-25T10:30:50Z
+nsgo-dev/nsgo,2327,fix(cli): fuzz only the requested package,2026-11-25T10:30:44Z
+nsgo-dev/nsgo,2326,fix(cli): skip target checks with no matching packages,2026-11-25T10:30:39Z
+nsgo-dev/nsgo,2322,feat(tsx): allow sandbox hosts to disable storage,2026-11-25T10:30:34Z
+nsgo-dev/nsgo,2281,fix(cli): match the build's JSON policy in check and test,2026-11-24T09:23:10Z
+nsgo-dev/nsgo,2282,fix(cli): allow skipping installers by desktop OS,2026-11-24T09:21:42Z
+nsgo-dev/nsgo,2283,fix(cli): rebuild Go-only apps when embedded assets change,2026-11-24T09:21:04Z
+nsgo-dev/nsgo,2280,fix(macos): preserve input letter spacing after editing,2026-11-24T07:38:20Z
+nsgo-dev/nsgo,2232,fix(desktop): animate panel frames on macOS and Windows,2026-11-23T11:10:45Z
+stencil-hq/ovnfs,104,fix(mount): allow non-interruptible macOS NFS mounts,2026-11-23T03:49:46Z
+nsgo-dev/nsgo,2022,feat(cli): add a dev server bind address,2026-11-22T14:38:37Z
+nsgo-dev/nsgo,1180,fix(macos): include native popups in test screenshots,2026-11-21T12:24:01Z
+nsgo-dev/nsgo,1039,fix(tsx): finish plugin calls when an async slice times out,2026-11-21T00:38:19Z
+stencil-hq/ovnfs,92,fix(nfs): honor stable writes and COMMIT,2026-11-20T13:25:46Z
+stencil-hq/ovnfs,89,fix(checkout): preserve sticky snapshots across name reuse,2026-11-20T13:25:46Z
+nsgo-dev/nsgo,972,fix(apple): size and align ellipsized text,2026-11-20T10:55:10Z
+stencil-hq/ovnfs,61,feat(status): report daemon build version,2026-11-16T22:56:30Z

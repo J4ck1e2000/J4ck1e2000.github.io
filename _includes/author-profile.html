@@ -1,0 +1,24 @@
+{% assign author = site.author %}
+<div class="profile_box frame" itemscope itemtype="https://schema.org/Person">
+  <figure class="portrait">
+    {% if author.avatar %}
+      <a href="{{ author.avatar | relative_url }}"><img class="author__avatar" src="{{ '/images/portrait.webp' | relative_url }}" loading="lazy" alt="{{ author.name[page.locale] }}" width="176" height="176" itemprop="image"></a>
+    {% else %}
+      <span class="author__avatar-fallback">HR</span>
+    {% endif %}
+    <figcaption>{{ author.location[page.locale] }}</figcaption>
+  </figure>
+  <section class="people">
+    <h2 itemprop="name">{{ author.name[page.locale] }}</h2>
+    {{ content }}
+  </section>
+  <section id="contact" class="author__details">
+    <h2>{% if page.locale == 'zh' %}联系我{% else %}Contact{% endif %}</h2>
+    <div class="email">
+      <a href="mailto:{{ author.email }}" itemprop="email">{{ author.email }}</a>
+      <button type="button" data-copy="{{ author.email | escape }}" aria-label="{% if page.locale == 'zh' %}复制邮箱{% else %}Copy email address{% endif %}" hidden>{% include icon.html name="copy" %}{% include icon.html name="check" %}</button>
+    </div>
+    <a href="https://github.com/{{ author.github }}" itemprop="sameAs">{% include icon.html name="github" %}GitHub{% include icon.html name="external" %}</a>
+    <a href="{{ author.googlescholar }}" itemprop="sameAs">{% include icon.html name="scholar" %}Google Scholar{% include icon.html name="external" %}</a>
+  </section>
+</div>

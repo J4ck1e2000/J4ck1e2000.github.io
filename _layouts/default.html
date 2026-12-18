@@ -1,0 +1,42 @@
+---
+layout: compress
+---
+
+<!doctype html>
+<html lang="{{ page.lang }}">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+
+  <body id="top">
+
+    <a class="skip-link" href="#main">{% if page.locale == 'zh' %}跳转到正文{% else %}Skip to content{% endif %}</a>
+
+    {% include masthead.html %}
+
+    <main id="main">
+      {% include contributions.html %}
+    </main>
+
+    <footer id="about-me">
+      {% include sidebar.html %}
+      <div class="colophon frame">
+        <a href="{{ page.url | relative_url }}">{{ site.author.github }}</a>
+        <a href="https://canvasui.dev/docs/components/asciify">Canvas UI · David Haz</a>
+        <a href="#top">{% if page.locale == 'zh' %}回到顶部{% else %}Back to top{% endif %}{% include icon.html name="up" %}</a>
+      </div>
+    </footer>
+
+    <div class="copy-notice" role="status"></div>
+    <dialog class="manual-copy" aria-labelledby="manual-title">
+      <form method="dialog">
+        <label id="manual-title" for="copy-value">{% if page.locale == 'zh' %}请手动复制以下内容{% else %}Copy this text manually{% endif %}</label>
+        <textarea id="copy-value" readonly></textarea>
+        <button type="submit">{% if page.locale == 'zh' %}关闭{% else %}Close{% endif %}</button>
+      </form>
+    </dialog>
+    {% include scripts.html %}
+
+  </body>
+</html>

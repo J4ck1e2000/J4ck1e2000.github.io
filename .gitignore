@@ -1,0 +1,9 @@
+_site/
+.work/
+.taste-skill/
+.bundle/
+vendor/bundle/
+.sass-cache/
+Gemfile.lock
+push.sh
+.DS_Store

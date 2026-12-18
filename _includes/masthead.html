@@ -1,0 +1,24 @@
+<header class="masthead">
+  <div class="frame">
+  <a class="identity" href="{{ page.url | relative_url }}" rel="home" aria-label="{{ site.author.github }} · {{ site.author.name[page.locale] }} · {% if page.locale == 'zh' %}主页{% else %}Home{% endif %}">
+    <svg width="38" height="30" viewBox="0 0 38 30" fill="none" aria-hidden="true">
+      <path d="M2 26 13 8l5 8 7-12 11 22H2Zm10 0 6-10 6 10" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+    </svg>
+    {{ site.author.github }}
+  </a>
+  <nav aria-label="{% if page.locale == 'zh' %}主导航{% else %}Main navigation{% endif %}">
+    {% for item in site.data.navigation[page.locale] %}
+      <a href="#{{ item.anchor }}">
+        {% if item.short %}<span class="nav-full">{{ item.title }}</span><span class="nav-short">{{ item.short }}</span>{% else %}{{ item.title }}{% endif %}
+      </a>
+    {% endfor %}
+  </nav>
+  <div class="masthead__lang-switch">
+    {% if page.locale == 'zh' %}
+      <span aria-current="page">中</span><a lang="en" aria-label="Switch to English" href="{{ page.alternate_url | relative_url }}">EN</a>
+    {% else %}
+      <a lang="zh-CN" aria-label="切换到中文" href="{{ page.alternate_url | relative_url }}">中</a><span aria-current="page">EN</span>
+    {% endif %}
+  </div>
+  </div>
+</header>

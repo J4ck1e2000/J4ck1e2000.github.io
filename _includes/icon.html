@@ -1,0 +1,14 @@
+<svg class="icon icon--{{ include.name }}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {% case include.name %}
+    {% when 'down' %}<path d="M12 3v18m-7-7 7 7 7-7"/>
+    {% when 'up' %}<path d="M12 21V3m-7 7 7-7 7 7"/>
+    {% when 'external' %}<path d="M5 19 19 5M6 5h13v13"/>
+    {% when 'chevron' %}<path d="m6 9 6 6 6-6"/>
+    {% when 'previous' %}<path d="m15 5-7 7 7 7"/>
+    {% when 'next' %}<path d="m9 5 7 7-7 7"/>
+    {% when 'copy' %}<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/>
+    {% when 'check' %}<path d="m4 12 5 5L20 6"/>
+    {% when 'github' %}<path d="M9 22v-3c-4 1-4-2-6-2.5M15 22v-3.5c0-1-.2-1.7-1-2.4 3.6-.4 7-1.7 7-7 0-1.5-.5-2.9-1.6-4 .3-.9.4-2-.1-3.1-1.5 0-3 .7-4 1.5a16 16 0 0 0-6.6 0C7.7 2.7 6.2 2 4.7 2c-.5 1.1-.4 2.2-.1 3.1C3.5 6.2 3 7.6 3 9.1c0 5.3 3.4 6.6 7 7-.8.7-1 1.4-1 2.4"/>
+    {% when 'scholar' %}<path d="M6.5 14 2 10l10-8 10 8-4.5 4"/><circle cx="12" cy="16" r="6"/>
+  {% endcase %}
+</svg>
