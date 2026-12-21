@@ -7,7 +7,7 @@ const tooltip = timeline.querySelector('.scrub-label');
 const stepper = document.querySelector('.stepper');
 const [previous, next] = stepper.querySelectorAll('button');
 const counter = stepper.querySelector('span');
-const changes = Array.from(document.querySelectorAll('.merge')).sort((a, b) =>
+const changes = Array.from(document.querySelectorAll('[data-merged]')).sort((a, b) =>
   a.dataset.merged.localeCompare(b.dataset.merged) ||
   Number(a.firstElementChild.textContent.slice(1)) - Number(b.firstElementChild.textContent.slice(1))
 );
@@ -43,7 +43,7 @@ function select() {
   next.disabled = index === changes.length - 1;
   counter.textContent = `${index + 1} / ${changes.length}`;
   tooltip.textContent = `${date.textContent} · ${label}`;
-  landscape.style.setProperty('--position', `${index / (changes.length - 1) * 100}%`);
+  landscape.style.setProperty('--position', `${index / Math.max(1, changes.length - 1) * 100}%`);
 }
 range.addEventListener('input', select);
 select();

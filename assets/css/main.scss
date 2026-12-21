@@ -131,7 +131,7 @@ a:hover .icon--external { transform: translate(2px, -2px); }
 .landscape:is(.scrubbing, :has(input:active, input:focus-visible, .stepper button:active)) .ridge::after { opacity: 1; }
 .timeline input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
 .timeline:has(:focus-visible) { outline: 2px solid var(--jade); outline-offset: 3px; }
-.readout, .selected, .merge { display: grid; align-items: baseline; gap: 20px; }
+.readout, .selected, .pull-request { display: grid; align-items: baseline; gap: 20px; }
 .readout { grid-template-columns: minmax(395px, 1fr) 2.1fr; min-height: 5em; align-items: start; gap: 4%; }
 .total, .stepper { display: flex; align-items: center; justify-content: space-between; }
 .stepper { font-variant-numeric: tabular-nums; font-size: var(--small); white-space: nowrap; }
@@ -142,8 +142,8 @@ a:hover .icon--external { transform: translate(2px, -2px); }
 .hint, time, .portrait figcaption { color: var(--muted); font-size: var(--small); }
 .selected { grid-template-columns: auto 1fr auto; min-height: 44px; padding-top: 2px; }
 .selected strong { text-decoration: underline; text-underline-offset: .22em; }
-.selected strong, .merge strong { color: var(--jade); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.selected span, .merge span { overflow-wrap: anywhere; }
+.selected strong, .pull-request strong { color: var(--jade); font-variant-numeric: tabular-nums; }
+.selected strong, .selected span, .pull-request span, .project-description { overflow-wrap: anywhere; }
 time { font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .chapter { padding-block: var(--space); }
@@ -155,7 +155,8 @@ time { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .project + .project { margin-top: clamp(28px, 3vw, 46px); }
 /* The repository link and disclosure share a row but remain separate tab stops. */
 .project h3, .project details { grid-area: 1 / 1; }
-.project h3 { place-self: start; z-index: 1; }
+.project-heading > span, .pr-state { font-size: var(--small); color: var(--muted); }
+.project h3 { place-self: start; z-index: 1; max-width: 22%; overflow-wrap: anywhere; }
 .project h3 a { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .project h3 .icon { color: var(--jade); }
 summary {
@@ -180,9 +181,11 @@ details ul { margin-top: 16px; }
   details[open]::details-content { block-size: auto; }
 }
 ul { list-style: none; padding: 0; }
-.merge { padding: 14px 18px; grid-template-columns: 5em 1fr auto; }
-.merge:hover, .more:hover { background: #253a30; }
-.merge:focus-visible, .more:focus-visible { outline-offset: -3px; }
+.pull-request { padding: 14px 18px; grid-template-columns: 5em 1fr 5em auto; }
+.pr-state { grid-column: 3; grid-row: 1; text-align: right; }
+.pull-request[data-merged] .pr-state { color: var(--jade); }
+.pull-request:hover, .more:hover { background: #253a30; }
+.pull-request:focus-visible, .more:focus-visible { outline-offset: -3px; }
 .more { width: 100%; min-height: 52px; gap: 10px; color: var(--jade); }
 .people a { display: inline-block; }
 .people a::after { bottom: 0; }
@@ -214,8 +217,14 @@ html:has(dialog[open]) { overflow: hidden; }
 .colophon { padding-bottom: 30px; gap: 20px; flex-wrap: wrap; color: var(--muted); }
 
 @media (max-width: 980px) {
-  .selected, .merge { grid-template-columns: 1fr auto; gap: 4px 14px; }
-  .selected span, .merge span { grid-column: 1 / -1; grid-row: 2; }
+  .selected, .pull-request { grid-template-columns: 1fr auto; gap: 4px 14px; }
+  .pull-request { grid-template-columns: 1fr auto auto; }
+  .pr-state { grid-column: 2; }
+  .selected span, .pull-request span:first-of-type { grid-column: 1 / -1; grid-row: 2; }
+  .project { display: block; }
+  .project h3 { max-width: none; }
+  summary { grid-template-columns: 1fr auto; }
+  .project-description { grid-column: 1; }
   .readout { grid-template-columns: 1fr 1.3fr; min-height: 7em; }
   .total { flex-wrap: wrap; }
   .profile_box { grid-template-columns: 15% 1fr auto; gap: 4%; }
@@ -231,13 +240,13 @@ html:has(dialog[open]) { overflow: hidden; }
   .ticks i { width: .42%; }
   .stepper { font-size: .8125rem; margin-right: -10px; }
   .total, .author__details { font-size: var(--small); }
-  .merge { padding-inline: 12px; }
+  .pull-request { padding-inline: 12px; }
   .hint { font-size: .8125rem; }
   .project-heading { flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; }
   .text-link { margin-left: 0; }
-  summary { grid-template-columns: auto 1fr; }
-  .project-count { grid-area: 1 / 2; gap: 6px; }
-  .project-description { grid-area: 2 / 1 / 3 / -1; padding-block: 4px 0; }
+  summary { display: block; }
+  .project-count { justify-content: space-between; gap: 6px; }
+  .project-description { display: block; padding-block: 4px 0; }
   .profile_box { grid-template-columns: 1fr auto; gap: 32px 16px; }
   .people { grid-column: 1 / -1; grid-row: 1; }
   .portrait { width: clamp(88px, 25vw, 140px); grid-area: 2 / 2; }

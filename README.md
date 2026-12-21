@@ -13,7 +13,8 @@ The previous `/en/` route redirects to `/`; `/about/` and `/about.html` redirect
 
 - Drag the mountain or timeline, use the previous/next controls, or press the arrow keys on the slider to explore merged pull requests. Expand a project to browse five more entries at a time. Without JavaScript, the full project lists remain available.
 - Use the copy button beside the email address. If clipboard access is blocked, the address opens for manual copying.
-- `_data/projects.yml` describes the four pinned repositories. `_data/merges.csv` is a snapshot of public PRs by `J4ck1e2000`, newest first by UTC merge time and PR number. The counts are derived from those rows, not fetched from GitHub on page load.
+- The project list shows all public PRs by `author.github`, including drafts (counted as open). Dates show when a PR was opened, merged, or closed, in UTC. Only merges appear on the timeline.
+- `_data/projects.yml` pins projects and supplies bilingual descriptions. Other repositories appear automatically with their latest PR title.
 
 - Edit the headline, education, and collaborators in `_pages/about.md` and `_pages/en.md`. The profile and contact links share the footer.
 - Keep masthead labels in `_data/navigation.yml`.
@@ -37,4 +38,8 @@ There is no automated test suite. Verify changes by building and inspecting `_si
 
 ## Optional integrations and deployment
 
-Google Analytics and Scholar citation display are disabled until their IDs and data source are configured. `google_scholar_crawler/` remains a standalone utility and has no active homepage workflow. Pushing to `master` triggers GitHub Pages deployment.
+GitHub Pages publishes from the root of `master`. With Actions enabled, **Sync public pull requests** runs hourly at minute 17. It commits `_data/pull_requests.csv` only when the data changes and requests a Pages rebuild. Visitors make no GitHub API calls. No personal token is needed.
+
+To refresh on demand or retry a failed build, use **Actions → Sync public pull requests → Run workflow** on `master`. For a local preview, sign in with `gh auth login`, run `ruby .github/sync_prs.rb`, then build the site. Pull the latest `master` before editing because automated updates can advance the branch.
+
+Google Analytics and Scholar citation display are disabled until their IDs and data source are configured. `google_scholar_crawler/` remains a standalone utility and has no active homepage workflow.

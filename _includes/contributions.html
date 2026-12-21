@@ -1,6 +1,10 @@
 {% assign locale = page.locale %}
-{% assign merges = site.data.merges %}
+{% assign requests = site.data.pull_requests %}
+{% assign merges = requests | where: 'state', 'merged' %}
 {% assign latest = merges.first %}
+{% assign pinned = site.data.projects | map: 'repo' %}
+{% assign repos = requests | map: 'repo' | uniq %}
+{% assign repos = pinned | concat: repos | uniq %}
 <section>
   <div class="intro frame">
     <h1>{{ page.hero_title | escape | newline_to_br }}</h1>
@@ -11,7 +15,7 @@
   </div>
   <figure class="landscape">
     <div class="ridge">
-      <img src="{{ '/images/merge-ridge.webp' | relative_url }}" fetchpriority="high" width="2560" height="736" alt="{% if locale == 'zh' %}每条山脊线代表一个已合并的 PR{% else %}A mountain range with one contour for each merged pull request{% endif %}">
+      <img src="{{ '/images/merge-ridge.webp' | relative_url }}" fetchpriority="high" width="2560" height="736" alt="{% if locale == 'zh' %}山脊下的时间轴记录已合并的 PR{% else %}A mountain ridge above the timeline of merged pull requests{% endif %}">
       <canvas aria-hidden="true"></canvas>
     </div>
     <figcaption class="frame">
@@ -35,7 +39,7 @@
         <a class="selected" href="https://github.com/{{ latest.repo }}/pull/{{ latest.number }}">
           <strong>{{ latest.repo | split: '/' | last }} #{{ latest.number }}</strong>
           <span lang="en">{{ latest.title | escape }}</span>
-          <time>{{ latest.merged | slice: 0,10 }}</time>
+          <time>{{ latest.date | slice: 0,10 }}</time>
         </a>
       </div>
     </figcaption>
@@ -44,23 +48,40 @@
 <section id="contributions" class="frame chapter">
   <div class="project-heading">
     <h2>{% if locale == 'zh' %}开源贡献{% else %}Open source{% endif %}</h2>
-    <time datetime="{{ latest.merged | slice: 0,10 }}">{% if locale == 'zh' %}截至{% else %}Through{% endif %} {{ latest.merged | slice: 0,10 }}</time>
-    <a class="text-link" href="https://github.com/search?q=is%3Apr+author%3A{{ site.author.github }}+is%3Amerged+is%3Apublic&amp;type=pullrequests">{% if locale == 'zh' %}在 GitHub 查看最新记录{% else %}Latest merges on GitHub{% endif %}{% include icon.html name="external" %}</a>
+    <span>{{ requests.size }} {% if locale == 'zh' %}个公开 PR{% else %}public PRs{% endif %}</span>
+    <a class="text-link" href="https://github.com/search?q=is%3Apr+author%3A{{ site.author.github }}+is%3Apublic&amp;type=pullrequests">{% if locale == 'zh' %}在 GitHub 查看最新记录{% else %}All PRs on GitHub{% endif %}{% include icon.html name="external" %}</a>
   </div>
   <div class="projects">
-    {% for project in site.data.projects %}
-      {% assign changes = merges | where: 'repo', project.repo %}
-      {% assign name = project.repo | split: '/' | last %}
+    {% for repo in repos %}
+      {% assign changes = requests | where: 'repo', repo %}
+      {% if changes.size == 0 %}{% continue %}{% endif %}
+      {% assign project = site.data.projects | where: 'repo', repo | first %}
+      {% assign name = repo | split: '/' | last %}
+      {% assign merged = changes | where: 'state', 'merged' | size %}
+      {% assign closed = changes | where: 'state', 'closed' | size %}
+      {% assign open = changes.size | minus: merged | minus: closed %}
       <article class="project" data-project="{{ name }}">
-        <h3><a href="https://github.com/{{ project.repo }}" aria-label="{{ project.repo }}">{{ name }} {% include icon.html name="external" %}</a></h3>
+        <h3><a href="https://github.com/{{ repo }}" aria-label="{{ repo }}">{{ name }} {% include icon.html name="external" %}</a></h3>
         <details>
           <summary>
-            <span class="project-description">{{ project[locale] }}</span>
-            <span class="project-count">{{ changes.size }} {% if locale == 'zh' %}个已合并 PR{% else %}merged PRs{% endif %} {% include icon.html name="chevron" %}</span>
+            <span class="project-description">{% if project %}{{ project[locale] }}{% else %}#{{ changes.first.number }} · {{ changes.first.title | escape }}{% endif %}</span>
+            <span class="project-count">
+              {% if merged > 0 %}{{ merged }} {% if locale == 'zh' %}已合并{% else %}merged{% endif %}{% endif %}
+              {% if open > 0 %}{% if merged > 0 %} · {% endif %}{{ open }} {% if locale == 'zh' %}进行中{% else %}open{% endif %}{% endif %}
+              {% if closed > 0 %}{% if closed < changes.size %} · {% endif %}{{ closed }} {% if locale == 'zh' %}已关闭{% else %}closed{% endif %}{% endif %}
+              {% include icon.html name="chevron" %}
+            </span>
           </summary>
           <ul>
             {% for pr in changes %}
-              <li><a class="merge" href="https://github.com/{{ project.repo }}/pull/{{ pr.number }}" data-merged="{{ pr.merged }}"><strong>#{{ pr.number }}</strong><span lang="en">{{ pr.title | escape }}</span><time>{{ pr.merged | slice: 0,10 }}</time></a></li>
+              <li>
+                <a class="pull-request" href="https://github.com/{{ repo }}/pull/{{ pr.number }}"{% if pr.state == 'merged' %} data-merged="{{ pr.date }}"{% endif %}>
+                  <strong>#{{ pr.number }}</strong>
+                  <span lang="en">{{ pr.title | escape }}</span>
+                  <time datetime="{{ pr.date }}">{{ pr.date | slice: 0,10 }}</time>
+                  <span class="pr-state">{% if locale == 'zh' %}{% case pr.state %}{% when 'merged' %}已合并{% when 'open' %}进行中{% when 'draft' %}草稿{% when 'closed' %}已关闭{% endcase %}{% else %}{{ pr.state | capitalize }}{% endif %}</span>
+                </a>
+              </li>
             {% endfor %}
           </ul>
           <button type="button" class="more" hidden>{% if locale == 'zh' %}显示更多{% else %}Show more{% endif %} {% include icon.html name="down" %}</button>

@@ -4,7 +4,7 @@ locale: zh
 lang: zh-CN
 alternate_url: /
 title: "任豪坤 — 开源贡献者"
-description: "浏览任豪坤在 nsgo、oh-my-pi、leaf 和 ovnfs 中已合并的 PR。"
+description: "按项目浏览任豪坤提交的公开 PR 及其状态，在时间轴上查看已合并的贡献。"
 hero_title: |-
   开源贡献者，
   专注于开发者工具。

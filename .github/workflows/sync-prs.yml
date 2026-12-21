@@ -1,0 +1,37 @@
+name: Sync public pull requests
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  pull-requests: read
+
+concurrency: sync-public-prs
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh public PRs
+        run: ruby .github/sync_prs.rb
+      - name: Publish changed data
+        run: |
+          if ! git diff --quiet -- _data/pull_requests.csv; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Sync public pull requests' -- _data/pull_requests.csv
+            git push origin HEAD:master
+          elif [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            exit 0
+          fi
+          # Pushes made with GITHUB_TOKEN do not trigger branch-based Pages builds.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

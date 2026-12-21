@@ -4,7 +4,7 @@ locale: en
 lang: en
 alternate_url: /zh/
 title: "Haokun Ren — Open Source Contributor"
-description: "Explore Haokun Ren’s merged pull requests in nsgo, oh-my-pi, leaf and ovnfs."
+description: "Explore Haokun Ren’s public pull requests by project and follow merged contributions on an interactive timeline."
 hero_title: |-
   I build open-source
   developer tools.
