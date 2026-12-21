@@ -1,4 +1,6 @@
 repo,number,title,state,date
+stencil-hq/tern,171,fix(tern): reveal command output across inline chats,open,2026-12-21T03:59:18Z
+stencil-hq/tern,170,fix(tern): keep remote POSIX paths intact on Windows,open,2026-12-21T03:59:18Z
 stencil-hq/tern,81,fix(cli): preserve program arguments when the configured shell is cmd.exe,merged,2026-12-20T21:34:28Z
 stencil-hq/tern,80,fix(gfx): avoid the first Metal archive crash on M4 and macOS 15.2,open,2026-12-20T16:12:01Z
 stencil-hq/tern,79,fix(macos): stop submitting Metal work after a GPU timeout,open,2026-12-20T16:11:58Z
