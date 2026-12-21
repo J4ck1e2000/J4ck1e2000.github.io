@@ -1,9 +1,13 @@
 {% assign locale = page.locale %}
 {% assign requests = site.data.pull_requests %}
-{% assign merges = requests | where: 'state', 'merged' %}
-{% assign latest = merges.first %}
+{% assign latest = requests.first %}
+{% assign states = site.data.pr_states[locale] %}
+{% assign merged_count = requests | where: 'state', 'merged' | size %}
+{% assign closed_count = requests | where: 'state', 'closed' | size %}
+{% assign open_count = requests.size | minus: merged_count | minus: closed_count %}
+{% assign activity = requests | sort: 'date' | reverse %}
 {% assign pinned = site.data.projects | map: 'repo' %}
-{% assign repos = requests | map: 'repo' | uniq %}
+{% assign repos = activity | map: 'repo' | uniq %}
 {% assign repos = pinned | concat: repos | uniq %}
 <section>
   <div class="intro frame">
@@ -15,20 +19,24 @@
   </div>
   <figure class="landscape">
     <div class="ridge">
-      <img src="{{ '/images/merge-ridge.webp' | relative_url }}" fetchpriority="high" width="2560" height="736" alt="{% if locale == 'zh' %}山脊下的时间轴记录已合并的 PR{% else %}A mountain ridge above the timeline of merged pull requests{% endif %}">
+      <img src="{{ '/images/merge-ridge.webp' | relative_url }}" fetchpriority="high" width="2560" height="736" alt="{% if locale == 'zh' %}山脊下的时间轴按提交时间排列所有公开 PR{% else %}A mountain ridge above all public pull requests in submission order{% endif %}">
       <canvas aria-hidden="true"></canvas>
     </div>
     <figcaption class="frame">
       <div class="timeline" hidden>
         <div class="ticks" aria-hidden="true"></div>
         <span class="scrub-label" aria-hidden="true"></span>
-        <input type="range" min="0" max="{{ merges.size | minus: 1 }}" value="{{ merges.size | minus: 1 }}" aria-label="{% if locale == 'zh' %}按合并时间浏览 PR{% else %}Browse pull requests by merge date{% endif %}">
+        <input type="range" min="0" max="{{ requests.size | minus: 1 }}" value="{{ requests.size | minus: 1 }}" aria-label="{% if locale == 'zh' %}按提交时间浏览 PR{% else %}Browse pull requests by submission date{% endif %}">
       </div>
       <div class="readout">
         <div class="total">
           <div>
-            <strong>{{ merges.size }} {% if locale == 'zh' %}个已合并 PR{% else %}merged pull requests{% endif %}</strong>
-            <span class="hint" hidden>{% if locale == 'zh' %}拖动山脉或时间轴{% else %}Drag the ridge or timeline{% endif %}</span>
+            <div class="pr-legend">
+              <span data-state="open">{{ open_count }} {{ states.open }}</span>
+              <span data-state="merged">{{ merged_count }} {{ states.merged }}</span>
+              <span data-state="closed">{{ closed_count }} {{ states.closed }}</span>
+            </div>
+            <span class="hint" hidden>{% if locale == 'zh' %}拖动山脊或时间轴，按提交时间浏览{% else %}Drag to browse by submission date{% endif %}</span>
           </div>
           <div class="stepper" hidden>
             <button type="button" aria-label="{% if locale == 'zh' %}上一个 PR{% else %}Previous PR{% endif %}">{% include icon.html name="previous" %}</button>
@@ -36,10 +44,11 @@
             <button type="button" aria-label="{% if locale == 'zh' %}下一个 PR{% else %}Next PR{% endif %}">{% include icon.html name="next" %}</button>
           </div>
         </div>
-        <a class="selected" href="https://github.com/{{ latest.repo }}/pull/{{ latest.number }}">
+        <a class="selected" data-state="{{ latest.state }}" href="https://github.com/{{ latest.repo }}/pull/{{ latest.number }}">
           <strong>{{ latest.repo | split: '/' | last }} #{{ latest.number }}</strong>
-          <span lang="en">{{ latest.title | escape }}</span>
-          <time>{{ latest.date | slice: 0,10 }}</time>
+          <span>{{ latest.title | escape }}</span>
+          <time datetime="{{ latest.created }}">{{ latest.created | slice: 0,10 }}</time>
+          <span class="pr-state">{{ states[latest.state] }}</span>
         </a>
       </div>
     </figcaption>
@@ -53,7 +62,7 @@
   </div>
   <div class="projects">
     {% for repo in repos %}
-      {% assign changes = requests | where: 'repo', repo %}
+      {% assign changes = activity | where: 'repo', repo %}
       {% if changes.size == 0 %}{% continue %}{% endif %}
       {% assign project = site.data.projects | where: 'repo', repo | first %}
       {% assign name = repo | split: '/' | last %}
@@ -75,11 +84,11 @@
           <ul>
             {% for pr in changes %}
               <li>
-                <a class="pull-request" href="https://github.com/{{ repo }}/pull/{{ pr.number }}"{% if pr.state == 'merged' %} data-merged="{{ pr.date }}"{% endif %}>
+                <a class="pull-request" href="https://github.com/{{ repo }}/pull/{{ pr.number }}" data-state="{{ pr.state }}" data-created="{{ pr.created }}">
                   <strong>#{{ pr.number }}</strong>
                   <span lang="en">{{ pr.title | escape }}</span>
                   <time datetime="{{ pr.date }}">{{ pr.date | slice: 0,10 }}</time>
-                  <span class="pr-state">{% if locale == 'zh' %}{% case pr.state %}{% when 'merged' %}已合并{% when 'open' %}进行中{% when 'draft' %}草稿{% when 'closed' %}已关闭{% endcase %}{% else %}{{ pr.state | capitalize }}{% endif %}</span>
+                  <span class="pr-state">{{ states[pr.state] }}</span>
                 </a>
               </li>
             {% endfor %}

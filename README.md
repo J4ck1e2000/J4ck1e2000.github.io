@@ -11,9 +11,9 @@ The previous `/en/` route redirects to `/`; `/about/` and `/about.html` redirect
 
 ## Content
 
-- Drag the mountain or timeline, use the previous/next controls, or press the arrow keys on the slider to explore merged pull requests. Expand a project to browse five more entries at a time. Without JavaScript, the full project lists remain available.
+- Drag the mountain or timeline, use the previous/next controls, or press the arrow keys on the slider to explore all public PRs in submission order. Green marks open PRs (including drafts), purple marks merges, and gray marks PRs closed without merging. A status change updates the color without moving the PR.
 - Use the copy button beside the email address. If clipboard access is blocked, the address opens for manual copying.
-- The project list shows all public PRs by `author.github`, including drafts (counted as open). Dates show when a PR was opened, merged, or closed, in UTC. Only merges appear on the timeline.
+- The timeline shows the original submission date. Project lists show the merge or closing date when applicable, otherwise the submission date. Dates are in UTC. Expand a project to browse five more entries at a time. Without JavaScript, the full lists remain available.
 - `_data/projects.yml` pins projects and supplies bilingual descriptions. Other repositories appear automatically with their latest PR title.
 
 - Edit the headline, education, and collaborators in `_pages/about.md` and `_pages/en.md`. The profile and contact links share the footer.

@@ -1,0 +1,10 @@
+en:
+  open: Open
+  merged: Merged
+  closed: Closed
+  draft: Draft
+zh:
+  open: 进行中
+  merged: 已合并
+  closed: 已关闭
+  draft: 草稿

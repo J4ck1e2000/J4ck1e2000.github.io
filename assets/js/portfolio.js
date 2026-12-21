@@ -7,18 +7,19 @@ const tooltip = timeline.querySelector('.scrub-label');
 const stepper = document.querySelector('.stepper');
 const [previous, next] = stepper.querySelectorAll('button');
 const counter = stepper.querySelector('span');
-const changes = Array.from(document.querySelectorAll('[data-merged]')).sort((a, b) =>
-  a.dataset.merged.localeCompare(b.dataset.merged) ||
-  Number(a.firstElementChild.textContent.slice(1)) - Number(b.firstElementChild.textContent.slice(1))
+// Reassemble the project links in submission order, independent of later state changes.
+const changes = Array.from(document.querySelectorAll('.pull-request')).sort((a, b) =>
+  a.dataset.created.localeCompare(b.dataset.created) ||
+  Number(a.firstElementChild.textContent.slice(1)) - Number(b.firstElementChild.textContent.slice(1)) ||
+  a.href.localeCompare(b.href)
 );
-
-// Keep the archive usable on its own. The slider indexes the same links by merge time.
-const days = changes.map(change => change.dataset.merged.slice(0, 10));
+const days = changes.map(change => change.dataset.created.slice(0, 10));
 const daily = new Map();
 for (const day of days) daily.set(day, (daily.get(day) || 0) + 1);
 const peak = Math.max(...daily.values());
-const ticks = days.map(day => {
+const ticks = days.map((day, index) => {
   const tick = document.createElement('i');
+  tick.dataset.state = changes[index].dataset.state;
   tick.style.height = `${8 + 23 * daily.get(day) / peak}px`;
   return tick;
 });
@@ -32,17 +33,21 @@ function select() {
   ticks[index].classList.add('active');
   const change = changes[index];
   const project = change.closest('article').dataset.project;
-  const [number, title, date] = change.children;
+  const [number, title, , status] = change.children;
   const label = `${project} ${number.textContent}`;
+  const day = days[index];
   readout.href = change.href;
+  readout.dataset.state = change.dataset.state;
   readout.children[0].textContent = label;
   readout.children[1].textContent = title.textContent;
-  readout.children[2].textContent = date.textContent;
-  range.setAttribute('aria-valuetext', `${date.textContent}, ${label}, ${title.textContent}`);
+  readout.children[2].dateTime = change.dataset.created;
+  readout.children[2].textContent = day;
+  readout.children[3].textContent = status.textContent;
+  range.setAttribute('aria-valuetext', `${day}, ${label}, ${status.textContent}, ${title.textContent}`);
   previous.disabled = index === 0;
   next.disabled = index === changes.length - 1;
   counter.textContent = `${index + 1} / ${changes.length}`;
-  tooltip.textContent = `${date.textContent} · ${label}`;
+  tooltip.textContent = `${day} · ${label}`;
   landscape.style.setProperty('--position', `${index / Math.max(1, changes.length - 1) * 100}%`);
 }
 range.addEventListener('input', select);

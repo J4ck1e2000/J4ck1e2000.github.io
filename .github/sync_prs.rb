@@ -31,15 +31,16 @@ JSON.parse(output).each do |page|
 
     state = pr.fetch('state').downcase
     state = 'draft' if state == 'open' && pr.fetch('isDraft')
-    date = pr['mergedAt'] || pr['closedAt'] || pr.fetch('createdAt')
-    rows << [repo.fetch('nameWithOwner'), pr.fetch('number'), pr.fetch('title'), state, date]
+    created = pr.fetch('createdAt')
+    date = pr['mergedAt'] || pr['closedAt'] || created
+    rows << [repo.fetch('nameWithOwner'), pr.fetch('number'), pr.fetch('title'), state, date, created]
   end
 end
-abort 'No public merges returned; keeping the previous timeline' unless rows.any? { |row| row[3] == 'merged' }
+abort 'No public pull requests returned; keeping the previous timeline' if rows.empty?
 
-rows.sort_by! { |repo, number, _, _, date| [date, number, repo] }
+rows.sort_by! { |repo, number, _, _, _, created| [created, number, repo] }
 CSV.open('_data/pull_requests.csv', 'w') do |csv|
-  csv << %w[repo number title state date]
+  csv << %w[repo number title state date created]
   rows.reverse_each { |row| csv << row }
 end
 puts "Synced #{rows.size} public pull requests for #{login}"

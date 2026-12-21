@@ -4,7 +4,7 @@ locale: zh
 lang: zh-CN
 alternate_url: /
 title: "任豪坤 — 开源贡献者"
-description: "按项目浏览任豪坤提交的公开 PR 及其状态，在时间轴上查看已合并的贡献。"
+description: "按项目或提交时间浏览任豪坤的全部公开 PR，查看每个 PR 的当前状态。"
 hero_title: |-
   开源贡献者，
   专注于开发者工具。
