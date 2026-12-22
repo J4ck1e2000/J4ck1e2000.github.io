@@ -1,7 +1,7 @@
 repo,number,title,state,date,created
-nsgo-dev/nsgo,5296,fix(canvas): preserve empty image slots in shader passes,open,2026-12-21T15:04:08Z,2026-12-21T15:04:08Z
+nsgo-dev/nsgo,5296,fix(canvas): preserve empty image slots in shader passes,merged,2026-12-21T23:08:48Z,2026-12-21T15:04:08Z
 nsgo-dev/nsgo,5295,fix(apple): keep nested shader images in the windowless renderer,open,2026-12-21T15:04:04Z,2026-12-21T15:04:04Z
-nsgo-dev/nsgo,5294,fix(chat): commit the composed word before sending a draft,open,2026-12-21T15:04:01Z,2026-12-21T15:04:01Z
+nsgo-dev/nsgo,5294,fix(chat): commit the composed word before sending a draft,merged,2026-12-21T22:56:42Z,2026-12-21T15:04:01Z
 stencil-hq/tern,281,fix(remote): receive direct QUIC replies via Tokio on Windows,open,2026-12-21T14:30:39Z,2026-12-21T14:30:39Z
 stencil-hq/tern,280,perf(wayland): skip redundant commits after Vulkan presentation,merged,2026-12-21T19:35:27Z,2026-12-21T14:30:38Z
 stencil-hq/tern,171,fix(tern): reveal command output across inline chats,merged,2026-12-21T16:09:50Z,2026-12-21T03:59:18Z
