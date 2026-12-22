@@ -36,7 +36,7 @@
               <span data-state="merged">{{ merged_count }} {{ states.merged }}</span>
               <span data-state="closed">{{ closed_count }} {{ states.closed }}</span>
             </div>
-            <span class="hint" hidden>{% if locale == 'zh' %}拖动山脊或时间轴，按提交时间浏览{% else %}Drag to browse by submission date{% endif %}</span>
+            <span class="hint" hidden>{% if locale == 'zh' %}拖动山脊或时间轴<span>，按提交时间浏览</span>{% else %}Drag to browse<span> by submission date</span>{% endif %}</span>
           </div>
           <div class="stepper" hidden>
             <button type="button" aria-label="{% if locale == 'zh' %}上一个 PR{% else %}Previous PR{% endif %}">{% include icon.html name="previous" %}</button>

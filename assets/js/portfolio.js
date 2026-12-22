@@ -23,7 +23,18 @@ const ticks = days.map((day, index) => {
   tick.style.height = `${8 + 23 * daily.get(day) / peak}px`;
   return tick;
 });
-timeline.querySelector('.ticks').append(...ticks);
+const track = timeline.querySelector('.ticks');
+track.append(...ticks);
+// Keep every PR's slot selectable, even when the phone layout skips some marks.
+let stride = 1;
+new ResizeObserver(([entry]) => {
+  const spacing = Math.ceil(5 * ticks.length / entry.contentRect.width);
+  if (spacing === stride) return;
+  stride = spacing;
+  ticks.forEach((tick, index) => {
+    tick.classList.toggle('minor', (ticks.length - 1 - index) % stride !== 0);
+  });
+}).observe(track);
 let current;
 function select() {
   const index = range.valueAsNumber;
