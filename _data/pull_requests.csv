@@ -1,14 +1,14 @@
 repo,number,title,state,date,created
-stencil-hq/tern,377,fix(files): refresh Git marks after external changes on Linux,open,2026-12-22T04:49:20Z,2026-12-22T04:49:20Z
-stencil-hq/tern,376,fix(plugins): keep typed awaitables usable in luau-lsp,open,2026-12-22T04:49:17Z,2026-12-22T04:49:17Z
+stencil-hq/tern,377,fix(files): refresh Git marks after external changes on Linux,merged,2026-12-22T22:59:56Z,2026-12-22T04:49:20Z
+stencil-hq/tern,376,fix(plugins): keep typed awaitables usable in luau-lsp,merged,2026-12-22T22:59:56Z,2026-12-22T04:49:17Z
 stencil-hq/tern,375,fix(git): keep the line under the review cursor readable,open,2026-12-22T04:49:14Z,2026-12-22T04:49:14Z
 nsgo-dev/nsgo,5296,fix(canvas): preserve empty image slots in shader passes,merged,2026-12-21T23:08:48Z,2026-12-21T15:04:08Z
-nsgo-dev/nsgo,5295,fix(apple): keep nested shader images in the windowless renderer,open,2026-12-21T15:04:04Z,2026-12-21T15:04:04Z
+nsgo-dev/nsgo,5295,fix(apple): keep nested shader images in the windowless renderer,merged,2026-12-22T19:25:06Z,2026-12-21T15:04:04Z
 nsgo-dev/nsgo,5294,fix(chat): commit the composed word before sending a draft,merged,2026-12-21T22:56:42Z,2026-12-21T15:04:01Z
 stencil-hq/tern,281,fix(remote): receive direct QUIC replies via Tokio on Windows,open,2026-12-21T14:30:39Z,2026-12-21T14:30:39Z
 stencil-hq/tern,280,perf(wayland): skip redundant commits after Vulkan presentation,merged,2026-12-21T19:35:27Z,2026-12-21T14:30:38Z
 stencil-hq/tern,171,fix(tern): reveal command output across inline chats,merged,2026-12-21T16:09:50Z,2026-12-21T03:59:18Z
-stencil-hq/tern,170,fix(tern): keep remote POSIX paths intact on Windows,open,2026-12-21T03:59:18Z,2026-12-21T03:59:18Z
+stencil-hq/tern,170,fix(tern): keep remote POSIX paths intact on Windows,merged,2026-12-22T22:59:56Z,2026-12-21T03:59:18Z
 stencil-hq/tern,81,fix(cli): preserve program arguments when the configured shell is cmd.exe,merged,2026-12-20T21:34:28Z,2026-12-20T16:17:18Z
 stencil-hq/tern,80,fix(gfx): avoid the first Metal archive crash on M4 and macOS 15.2,open,2026-12-20T16:12:01Z,2026-12-20T16:12:01Z
 stencil-hq/tern,79,fix(macos): stop submitting Metal work after a GPU timeout,open,2026-12-20T16:11:58Z,2026-12-20T16:11:58Z
