@@ -19,8 +19,12 @@
   </div>
   <figure class="landscape">
     <div class="ridge">
-      <img src="{{ '/images/merge-ridge.webp' | relative_url }}" fetchpriority="high" width="2560" height="736" alt="{% if locale == 'zh' %}山脊下的时间轴按提交时间排列所有公开 PR{% else %}A mountain ridge above all public pull requests in submission order{% endif %}">
+      {% assign ridge_image = '/images/merge-ridge.webp' | relative_url %}
+      <img src="{{ ridge_image }}" fetchpriority="high" width="2560" height="736" alt="{% if locale == 'zh' %}山脊下的时间轴按提交时间排列所有公开 PR{% else %}A mountain ridge above all public pull requests in submission order{% endif %}">
       <canvas aria-hidden="true"></canvas>
+      <div class="ridge__lens" aria-hidden="true">
+        <div><img src="{{ ridge_image }}" alt="" width="2560" height="736"></div>
+      </div>
     </div>
     <figcaption class="frame">
       <div class="timeline" hidden>

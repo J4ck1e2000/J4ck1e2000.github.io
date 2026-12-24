@@ -59,7 +59,7 @@ function select() {
   next.disabled = index === changes.length - 1;
   counter.textContent = `${index + 1} / ${changes.length}`;
   tooltip.textContent = `${day} · ${label}`;
-  landscape.style.setProperty('--position', `${index / Math.max(1, changes.length - 1) * 100}%`);
+  landscape.style.setProperty('--progress', index / Math.max(1, changes.length - 1));
 }
 range.addEventListener('input', select);
 select();
@@ -68,7 +68,7 @@ previous.addEventListener('click', () => { range.stepDown(); select(); });
 next.addEventListener('click', () => { range.stepUp(); select(); });
 
 function scrub(event) {
-  const rect = ridge.getBoundingClientRect();
+  const rect = track.getBoundingClientRect();
   range.value = Math.round((event.clientX - rect.left) / rect.width * range.max);
   select();
 }
