@@ -1,7 +1,7 @@
 repo,number,title,state,date,created
 nsgo-dev/nsgo,5819,test(windows): stabilize WASAPI position poller startup,open,2026-12-24T08:55:54Z,2026-12-24T08:55:54Z
 nsgo-dev/nsgo,5818,fix(layout): clamp leaf content size to min and max sizes,open,2026-12-24T08:55:51Z,2026-12-24T08:55:51Z
-nsgo-dev/nsgo,5817,fix(wgsl): lower select on f32 vectors per component,open,2026-12-24T08:55:48Z,2026-12-24T08:55:48Z
+nsgo-dev/nsgo,5817,fix(wgsl): lower select on f32 vectors per component,merged,2026-12-24T16:52:21Z,2026-12-24T08:55:48Z
 nsgo-dev/nsgo,5816,fix(nsgo): reject -target with package tree patterns,open,2026-12-24T08:55:44Z,2026-12-24T08:55:44Z
 nsgo-dev/nsgo,5815,fix(android): gate clip path bytes on runtime feature,open,2026-12-24T08:55:41Z,2026-12-24T08:55:41Z
 stencil-hq/tern,653,fix(wayland): recognize wheel steps without an axis source,merged,2026-12-24T04:11:19Z,2026-12-24T02:36:11Z
