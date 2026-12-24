@@ -1,10 +1,13 @@
 repo,number,title,state,date,created
+stencil-hq/tern,653,fix(wayland): recognize wheel steps without an axis source,merged,2026-12-24T04:11:19Z,2026-12-24T02:36:11Z
+stencil-hq/tern,652,fix(tern-surface): keep the Bash preview still while the active line is visible,merged,2026-12-24T04:11:19Z,2026-12-24T02:36:08Z
+stencil-hq/tern,651,fix(tern-surface): keep the default ACP approval visible with long labels,merged,2026-12-24T04:11:19Z,2026-12-24T02:36:05Z
 stencil-hq/tern,535,fix(daemon): passed the Linux desktop session to local panes,open,2026-12-23T05:36:04Z,2026-12-23T05:36:04Z
 stencil-hq/tern,534,fix(termview): drew OSC 66 text at its requested size and alignment,open,2026-12-23T05:36:00Z,2026-12-23T05:36:00Z
-stencil-hq/tern,533,fix(account): shared the Stencil sign-in across desktop windows,open,2026-12-23T05:35:56Z,2026-12-23T05:35:56Z
+stencil-hq/tern,533,fix(account): shared the Stencil sign-in across desktop windows,merged,2026-12-24T04:48:59Z,2026-12-23T05:35:56Z
 stencil-hq/tern,377,fix(files): refresh Git marks after external changes on Linux,merged,2026-12-22T22:59:56Z,2026-12-22T04:49:20Z
 stencil-hq/tern,376,fix(plugins): keep typed awaitables usable in luau-lsp,merged,2026-12-22T22:59:56Z,2026-12-22T04:49:17Z
-stencil-hq/tern,375,fix(git): keep the line under the review cursor readable,open,2026-12-22T04:49:14Z,2026-12-22T04:49:14Z
+stencil-hq/tern,375,fix(git): keep the line under the review cursor readable,closed,2026-12-24T03:40:39Z,2026-12-22T04:49:14Z
 nsgo-dev/nsgo,5296,fix(canvas): preserve empty image slots in shader passes,merged,2026-12-21T23:08:48Z,2026-12-21T15:04:08Z
 nsgo-dev/nsgo,5295,fix(apple): keep nested shader images in the windowless renderer,merged,2026-12-22T19:25:06Z,2026-12-21T15:04:04Z
 nsgo-dev/nsgo,5294,fix(chat): commit the composed word before sending a draft,merged,2026-12-21T22:56:42Z,2026-12-21T15:04:01Z
@@ -13,7 +16,7 @@ stencil-hq/tern,280,perf(wayland): skip redundant commits after Vulkan presentat
 stencil-hq/tern,171,fix(tern): reveal command output across inline chats,merged,2026-12-21T16:09:50Z,2026-12-21T03:59:18Z
 stencil-hq/tern,170,fix(tern): keep remote POSIX paths intact on Windows,merged,2026-12-22T22:59:56Z,2026-12-21T03:59:18Z
 stencil-hq/tern,81,fix(cli): preserve program arguments when the configured shell is cmd.exe,merged,2026-12-20T21:34:28Z,2026-12-20T16:17:18Z
-stencil-hq/tern,80,fix(gfx): avoid the first Metal archive crash on M4 and macOS 15.2,open,2026-12-20T16:12:01Z,2026-12-20T16:12:01Z
+stencil-hq/tern,80,fix(gfx): avoid the first Metal archive crash on M4 and macOS 15.2,merged,2026-12-24T04:48:59Z,2026-12-20T16:12:01Z
 stencil-hq/tern,79,fix(macos): stop submitting Metal work after a GPU timeout,open,2026-12-20T16:11:58Z,2026-12-20T16:11:58Z
 stencil-hq/tern,16,fix(git): keep linked worktree changes in sync,merged,2026-12-20T15:04:31Z,2026-12-20T07:49:32Z
 nsgo-dev/nsgo,4981,fix(linux): resolve update dependencies and report missing authorization,closed,2026-12-18T17:45:55Z,2026-12-18T16:34:44Z
