@@ -5,9 +5,7 @@ lang: en
 alternate_url: /zh/
 title: "Haokun Ren — Open Source Contributor"
 description: "Browse Haokun Ren’s public pull requests by project or submission date and see which are open, merged or closed."
-hero_title: |-
-  I build open-source
-  developer tools.
+hero_title: "Sleep Is All You Need"
 redirect_from:
   - /en/
 ---
