@@ -1,4 +1,8 @@
 repo,number,title,state,date,created
+stencil-hq/tern,1034,fix(phone): kept phone memory bounded when many tabs are open,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
+stencil-hq/tern,1033,fix(files): kept a note's text when its hub is replaced,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
+stencil-hq/tern,1032,fix(lens): kept spaced ls names whole when they exist on disk,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
+DeepanshuMishraa/leaf,225,feat(diff): Show the keys under the diff,merged,2026-12-25T13:28:24Z,2026-12-25T10:52:06Z
 nsgo-dev/nsgo,6104,fix(ui): give sidebar sections with equal titles their own keys,open,2026-12-25T10:15:04Z,2026-12-25T10:15:04Z
 nsgo-dev/nsgo,6103,fix(richeditor): place RTL overlays physically from the content box,open,2026-12-25T10:14:58Z,2026-12-25T10:14:58Z
 nsgo-dev/nsgo,6102,fix(gpu): draw surface color in an OpenGL pass with a depth texture,open,2026-12-25T10:14:53Z,2026-12-25T10:14:53Z
@@ -12,7 +16,7 @@ stencil-hq/tern,821,test(term): covered OSC 8 file links under mouse reporting,o
 stencil-hq/tern,820,fix(mac): kept screen cursor discovery out of Launch Services,open,2026-12-25T05:43:10Z,2026-12-25T05:43:10Z
 stencil-hq/tern,819,fix(daemon): replayed unacknowledged input after a reconnect,open,2026-12-25T05:43:06Z,2026-12-25T05:43:06Z
 stencil-hq/tern,818,fix(tern): kept the composer folder chip beside directory views,open,2026-12-25T05:43:03Z,2026-12-25T05:43:03Z
-nsgo-dev/nsgo,5819,test(windows): stabilize WASAPI position poller startup,open,2026-12-24T08:55:54Z,2026-12-24T08:55:54Z
+nsgo-dev/nsgo,5819,test(windows): stabilize WASAPI position poller startup,closed,2026-12-25T17:31:20Z,2026-12-24T08:55:54Z
 nsgo-dev/nsgo,5818,fix(layout): clamp leaf content size to min and max sizes,open,2026-12-24T08:55:51Z,2026-12-24T08:55:51Z
 nsgo-dev/nsgo,5817,fix(wgsl): lower select on f32 vectors per component,merged,2026-12-24T16:52:21Z,2026-12-24T08:55:48Z
 nsgo-dev/nsgo,5816,fix(nsgo): reject -target with package tree patterns,open,2026-12-24T08:55:44Z,2026-12-24T08:55:44Z
