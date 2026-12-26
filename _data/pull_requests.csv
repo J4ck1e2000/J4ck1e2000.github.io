@@ -1,13 +1,18 @@
 repo,number,title,state,date,created
+nsgo-dev/nsgo,6346,"fix(input): ellipsize multiline placeholders on macOS, iOS and Windows",merged,2026-12-26T09:32:31Z,2026-12-26T08:35:50Z
+nsgo-dev/nsgo,6345,fix(macos): report the left mouse button up after a file drag,merged,2026-12-26T09:32:16Z,2026-12-26T08:35:50Z
+nsgo-dev/nsgo,6344,fix(input): stop reporting Escape through OnKeyPress on macOS and the web,merged,2026-12-26T09:32:02Z,2026-12-26T08:35:50Z
+nsgo-dev/nsgo,6343,fix(nsgo): honor OnError in Run on every platform,open,2026-12-26T08:35:50Z,2026-12-26T08:35:50Z
+nsgo-dev/nsgo,6342,fix(layout): honor intrinsic minimum sizes on flex items,open,2026-12-26T08:35:50Z,2026-12-26T08:35:50Z
 stencil-hq/tern,1034,fix(phone): kept phone memory bounded when many tabs are open,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
 stencil-hq/tern,1033,fix(files): kept a note's text when its hub is replaced,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
 stencil-hq/tern,1032,fix(lens): kept spaced ls names whole when they exist on disk,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
 DeepanshuMishraa/leaf,225,feat(diff): Show the keys under the diff,merged,2026-12-25T13:28:24Z,2026-12-25T10:52:06Z
 nsgo-dev/nsgo,6104,fix(ui): give sidebar sections with equal titles their own keys,open,2026-12-25T10:15:04Z,2026-12-25T10:15:04Z
-nsgo-dev/nsgo,6103,fix(richeditor): place RTL overlays physically from the content box,open,2026-12-25T10:14:58Z,2026-12-25T10:14:58Z
-nsgo-dev/nsgo,6102,fix(gpu): draw surface color in an OpenGL pass with a depth texture,open,2026-12-25T10:14:53Z,2026-12-25T10:14:53Z
-nsgo-dev/nsgo,6101,fix(gpu): emit valid GLSL for helper texture and sampler parameters,open,2026-12-25T10:14:49Z,2026-12-25T10:14:49Z
-nsgo-dev/nsgo,6100,fix(base): keep presses through a wobble in controls,open,2026-12-25T10:14:45Z,2026-12-25T10:14:45Z
+nsgo-dev/nsgo,6103,fix(richeditor): place RTL overlays physically from the content box,merged,2026-12-26T04:43:15Z,2026-12-25T10:14:58Z
+nsgo-dev/nsgo,6102,fix(gpu): draw surface color in an OpenGL pass with a depth texture,merged,2026-12-26T05:24:31Z,2026-12-25T10:14:53Z
+nsgo-dev/nsgo,6101,fix(gpu): emit valid GLSL for helper texture and sampler parameters,merged,2026-12-26T04:43:00Z,2026-12-25T10:14:49Z
+nsgo-dev/nsgo,6100,fix(base): keep presses through a wobble in controls,merged,2026-12-26T04:30:12Z,2026-12-25T10:14:45Z
 stencil-hq/tern,825,fix(remote): bounded SSH agent replies,open,2026-12-25T05:51:20Z,2026-12-25T05:51:20Z
 stencil-hq/tern,824,fix(ui): committed IME composition when a field loses focus,open,2026-12-25T05:43:23Z,2026-12-25T05:43:23Z
 stencil-hq/tern,823,fix(tern): showed an approval arriving in the focused chat,open,2026-12-25T05:43:19Z,2026-12-25T05:43:19Z
@@ -214,11 +219,3 @@ stencil-hq/ovnfs,92,fix(nfs): honor stable writes and COMMIT,merged,2026-11-20T1
 stencil-hq/ovnfs,89,fix(checkout): preserve sticky snapshots across name reuse,merged,2026-11-20T13:25:46Z,2026-11-18T16:43:04Z
 can1357/oh-my-pi,19450,fix(vcs): recover repository opens from an invalid cwd,open,2026-11-16T13:49:31Z,2026-11-16T13:49:31Z
 stencil-hq/ovnfs,61,feat(status): report daemon build version,merged,2026-11-16T22:56:30Z,2026-11-16T07:57:45Z
-J4ck1e2000/nexus-agent-go,18,feat: AI 对话历史持久化、删除与多轮上下文,merged,2026-10-04T08:02:03Z,2026-10-04T08:01:28Z
-J4ck1e2000/nexus-agent-go,17,"fix(desktop): usability pass — state preservation, dialog guards, interaction polish",merged,2026-10-04T06:16:24Z,2026-10-04T06:14:55Z
-J4ck1e2000/nexus-agent-go,16,feat(ssh): secure shared server enrollment,merged,2026-10-03T14:02:31Z,2026-10-03T14:00:10Z
-J4ck1e2000/nexus-agent-go,15,feat: gateway agentless SSH collector (agentless monitoring for Linux GPU servers),merged,2026-10-03T07:55:30Z,2026-10-03T07:53:38Z
-J4ck1e2000/nexus-agent-go,14,feat(desktop): Electron + React + TypeScript desktop client,merged,2026-10-02T17:25:32Z,2026-10-02T17:23:36Z
-J4ck1e2000/nexus-agent-go,10,Feat(ai): migrate AI pipeline to Eino ChatModel/ADK with native tools and retriever,merged,2026-04-13T12:16:42Z,2026-04-13T12:16:25Z
-J4ck1e2000/nexus-agent-go,6,"Fix(gateway, dashboard): prevent duplicate Agent URL and fix truncated sidebar node cards",merged,2026-03-24T04:20:17Z,2026-03-24T04:18:35Z
-J4ck1e2000/nexus-agent-go,5,Feat(gateway): add Redis-backed node state polling and nodes overview API,merged,2026-03-24T02:16:55Z,2026-03-24T02:16:14Z
