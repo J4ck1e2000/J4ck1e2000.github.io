@@ -1,4 +1,13 @@
 repo,number,title,state,date,created
+nsgo-dev/nsgo,6591,fix(core): preserve damaged storage copies and report damage,open,2026-12-27T08:12:42Z,2026-12-27T08:12:42Z
+nsgo-dev/nsgo,6590,"feat(base,ui): add pull to refresh to List",open,2026-12-27T08:12:36Z,2026-12-27T08:12:36Z
+nsgo-dev/nsgo,6589,fix(nsgotest): keep the macOS Scroll delta whole,open,2026-12-27T08:12:33Z,2026-12-27T08:12:33Z
+nsgo-dev/nsgo,6588,fix(layout): apply aspect ratio to flexed sizes,open,2026-12-27T08:12:30Z,2026-12-27T08:12:30Z
+nsgo-dev/nsgo,6587,feat(core): add modal-aware key polling,open,2026-12-27T08:12:26Z,2026-12-27T08:12:26Z
+nsgo-dev/nsgo,6585,feat(base): add Ref and LabelledBy to Toggle,open,2026-12-27T08:12:24Z,2026-12-27T08:12:24Z
+nsgo-dev/nsgo,6584,feat(cli): let nsgo check take several paths,open,2026-12-27T08:12:20Z,2026-12-27T08:12:20Z
+nsgo-dev/nsgo,6583,fix(gpu): count only bind groups a pipeline's entries read,open,2026-12-27T08:12:17Z,2026-12-27T08:12:17Z
+nsgo-dev/nsgo,6581,fix(ui): draw a focus ring on Switch,open,2026-12-27T08:12:13Z,2026-12-27T08:12:13Z
 theblazehen/awesome-tern,170,Add tern-plugin-store to Plugin templates and tooling,merged,2026-12-27T06:34:08Z,2026-12-27T06:32:56Z
 theblazehen/awesome-tern,169,Add GitHub Inbox to Review and feedback,merged,2026-12-27T06:32:46Z,2026-12-27T06:32:15Z
 nsgo-dev/nsgo,6346,"fix(input): ellipsize multiline placeholders on macOS, iOS and Windows",merged,2026-12-26T09:32:31Z,2026-12-26T08:35:50Z

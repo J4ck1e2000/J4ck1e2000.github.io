@@ -2,6 +2,18 @@
 {% assign requests = site.data.pull_requests %}
 {% assign latest = requests.first %}
 {% assign states = site.data.pr_states[locale] %}
+{% assign summary_open = 'open' %}
+{% assign summary_merged = 'merged' %}
+{% assign summary_closed = 'closed' %}
+{% assign summary_show_more = 'Show more' %}
+{% assign summary_total = 'public PRs' %}
+{% if locale == 'zh' %}
+  {% assign summary_open = '进行中' %}
+  {% assign summary_merged = '已合并' %}
+  {% assign summary_closed = '已关闭' %}
+  {% assign summary_show_more = '显示更多' %}
+  {% assign summary_total = '个公开 PR' %}
+{% endif %}
 {% assign merged_count = requests | where: 'state', 'merged' | size %}
 {% assign closed_count = requests | where: 'state', 'closed' | size %}
 {% assign open_count = requests.size | minus: merged_count | minus: closed_count %}
@@ -73,7 +85,7 @@
       {% assign merged = changes | where: 'state', 'merged' | size %}
       {% assign closed = changes | where: 'state', 'closed' | size %}
       {% assign open = changes.size | minus: merged | minus: closed %}
-      <article class="project" data-project="{{ name }}">
+      <article class="project" data-project="{{ name }}" data-repo="{{ repo }}">
         <h3><a href="https://github.com/{{ repo }}" aria-label="{{ repo }}">{{ name }} {% include icon.html name="external" %}</a></h3>
         <details>
           <summary>
@@ -102,4 +114,19 @@
       </article>
     {% endfor %}
   </div>
+  <script type="application/json" id="contributions-config">
+    {
+      "login": {{ site.author.github | jsonify }},
+      "locale": {{ locale | jsonify }},
+      "states": {{ states | jsonify }},
+      "projects": {{ site.data.projects | jsonify }},
+      "labels": {
+        "open": {{ summary_open | jsonify }},
+        "merged": {{ summary_merged | jsonify }},
+        "closed": {{ summary_closed | jsonify }},
+        "showMore": {{ summary_show_more | jsonify }},
+        "total": {{ summary_total | jsonify }}
+      }
+    }
+  </script>
 </section>

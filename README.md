@@ -12,6 +12,7 @@ The previous `/en/` route redirects to `/`; `/about/` and `/about.html` redirect
 ## Content
 
 - Drag the mountain or timeline, use the previous/next controls, or press the arrow keys on the slider to explore all public PRs in submission order. Green marks open PRs (including drafts), purple marks merges, and gray marks PRs closed without merging. A status change updates the color without moving the PR.
+- On load, the page refreshes public PRs directly from GitHub's search API so new PRs and status changes appear without waiting for the scheduled sync. If the API is unavailable or rate-limited, the committed snapshot remains on screen.
 - Use the copy button beside the email address. If clipboard access is blocked, the address opens for manual copying.
 - The timeline shows the original submission date. Project lists show the merge or closing date when applicable, otherwise the submission date. Dates are in UTC. Expand a project to browse five more entries at a time. Without JavaScript, the full lists remain available.
 - `_data/projects.yml` pins projects and supplies bilingual descriptions. Other repositories appear automatically with their latest PR title.
@@ -38,7 +39,7 @@ There is no automated test suite. Verify changes by building and inspecting `_si
 
 ## Optional integrations and deployment
 
-GitHub Pages publishes from the root of `master`. With Actions enabled, **Sync public pull requests** runs hourly at minute 17. It commits `_data/pull_requests.csv` only when the data changes and requests a Pages rebuild. Visitors make no GitHub API calls. No personal token is needed.
+GitHub Pages publishes from the root of `master`. With Actions enabled, **Sync public pull requests** runs on an hourly schedule (GitHub may delay scheduled runs). It commits `_data/pull_requests.csv` only when the snapshot changes and requests a Pages rebuild. The committed CSV is the no-JavaScript and offline fallback; browsers also fetch the latest public PRs from GitHub's unauthenticated search API on page load and re-render the timeline, counts and project lists. No personal token is needed.
 
 To refresh on demand or retry a failed build, use **Actions → Sync public pull requests → Run workflow** on `master`. For a local preview, sign in with `gh auth login`, run `ruby .github/sync_prs.rb`, then build the site. Pull the latest `master` before editing because automated updates can advance the branch.
 

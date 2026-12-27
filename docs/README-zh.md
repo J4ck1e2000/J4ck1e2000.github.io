@@ -32,4 +32,4 @@ bundle exec jekyll build
 
 ## 可选集成与部署
 
-Google Analytics 和 Scholar 引用数展示在配置对应 ID 和数据源前保持关闭。`google_scholar_crawler/` 是独立工具，目前没有连接主页的自动更新 workflow。推送到 `master` 会触发 GitHub Pages 部署。
+Google Analytics 和 Scholar 引用数展示在配置对应 ID 和数据源前保持关闭。`google_scholar_crawler/` 是独立工具，目前没有连接主页的自动更新 workflow。推送到 `master` 会触发 GitHub Pages 部署。**Sync public pull requests** 会定时同步 `_data/pull_requests.csv` 并在数据变化时请求重建；页面加载时还会直接从 GitHub 搜索 API 刷新公开 PR，API 不可用或触发限流时继续显示已提交的快照。
