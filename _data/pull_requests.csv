@@ -1,26 +1,28 @@
 repo,number,title,state,date,created
+theblazehen/awesome-tern,170,Add tern-plugin-store to Plugin templates and tooling,merged,2026-12-27T06:34:08Z,2026-12-27T06:32:56Z
+theblazehen/awesome-tern,169,Add GitHub Inbox to Review and feedback,merged,2026-12-27T06:32:46Z,2026-12-27T06:32:15Z
 nsgo-dev/nsgo,6346,"fix(input): ellipsize multiline placeholders on macOS, iOS and Windows",merged,2026-12-26T09:32:31Z,2026-12-26T08:35:50Z
 nsgo-dev/nsgo,6345,fix(macos): report the left mouse button up after a file drag,merged,2026-12-26T09:32:16Z,2026-12-26T08:35:50Z
 nsgo-dev/nsgo,6344,fix(input): stop reporting Escape through OnKeyPress on macOS and the web,merged,2026-12-26T09:32:02Z,2026-12-26T08:35:50Z
 nsgo-dev/nsgo,6343,fix(nsgo): honor OnError in Run on every platform,merged,2026-12-26T14:26:46Z,2026-12-26T08:35:50Z
 nsgo-dev/nsgo,6342,fix(layout): honor intrinsic minimum sizes on flex items,merged,2026-12-26T14:26:30Z,2026-12-26T08:35:50Z
-stencil-hq/tern,1034,fix(phone): kept phone memory bounded when many tabs are open,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
-stencil-hq/tern,1033,fix(files): kept a note's text when its hub is replaced,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
-stencil-hq/tern,1032,fix(lens): kept spaced ls names whole when they exist on disk,open,2026-12-25T17:20:37Z,2026-12-25T17:20:37Z
+stencil-hq/tern,1034,fix(phone): kept phone memory bounded when many tabs are open,closed,2026-12-27T02:44:28Z,2026-12-25T17:20:37Z
+stencil-hq/tern,1033,fix(files): kept a note's text when its hub is replaced,closed,2026-12-27T02:44:32Z,2026-12-25T17:20:37Z
+stencil-hq/tern,1032,fix(lens): kept spaced ls names whole when they exist on disk,merged,2026-12-27T02:31:13Z,2026-12-25T17:20:37Z
 DeepanshuMishraa/leaf,225,feat(diff): Show the keys under the diff,merged,2026-12-25T13:28:24Z,2026-12-25T10:52:06Z
 nsgo-dev/nsgo,6104,fix(ui): give sidebar sections with equal titles their own keys,merged,2026-12-26T12:56:15Z,2026-12-25T10:15:04Z
 nsgo-dev/nsgo,6103,fix(richeditor): place RTL overlays physically from the content box,merged,2026-12-26T04:43:15Z,2026-12-25T10:14:58Z
 nsgo-dev/nsgo,6102,fix(gpu): draw surface color in an OpenGL pass with a depth texture,merged,2026-12-26T05:24:31Z,2026-12-25T10:14:53Z
 nsgo-dev/nsgo,6101,fix(gpu): emit valid GLSL for helper texture and sampler parameters,merged,2026-12-26T04:43:00Z,2026-12-25T10:14:49Z
 nsgo-dev/nsgo,6100,fix(base): keep presses through a wobble in controls,merged,2026-12-26T04:30:12Z,2026-12-25T10:14:45Z
-stencil-hq/tern,825,fix(remote): bounded SSH agent replies,open,2026-12-25T05:51:20Z,2026-12-25T05:51:20Z
-stencil-hq/tern,824,fix(ui): committed IME composition when a field loses focus,open,2026-12-25T05:43:23Z,2026-12-25T05:43:23Z
+stencil-hq/tern,825,fix(remote): bounded SSH agent replies,closed,2026-12-27T03:19:27Z,2026-12-25T05:51:20Z
+stencil-hq/tern,824,fix(ui): committed IME composition when a field loses focus,merged,2026-12-27T02:31:13Z,2026-12-25T05:43:23Z
 stencil-hq/tern,823,fix(tern): showed an approval arriving in the focused chat,merged,2026-12-26T23:55:15Z,2026-12-25T05:43:19Z
-stencil-hq/tern,822,fix(mac): exposed the macOS window root as a group,open,2026-12-25T05:43:16Z,2026-12-25T05:43:16Z
+stencil-hq/tern,822,fix(mac): exposed the macOS window root as a group,merged,2026-12-27T02:31:13Z,2026-12-25T05:43:16Z
 stencil-hq/tern,821,test(term): covered OSC 8 file links under mouse reporting,open,2026-12-25T05:43:13Z,2026-12-25T05:43:13Z
 stencil-hq/tern,820,fix(mac): kept screen cursor discovery out of Launch Services,open,2026-12-25T05:43:10Z,2026-12-25T05:43:10Z
-stencil-hq/tern,819,fix(daemon): replayed unacknowledged input after a reconnect,open,2026-12-25T05:43:06Z,2026-12-25T05:43:06Z
-stencil-hq/tern,818,fix(tern): kept the composer folder chip beside directory views,open,2026-12-25T05:43:03Z,2026-12-25T05:43:03Z
+stencil-hq/tern,819,fix(daemon): replayed unacknowledged input after a reconnect,closed,2026-12-27T02:44:52Z,2026-12-25T05:43:06Z
+stencil-hq/tern,818,fix(tern): kept the composer folder chip beside directory views,merged,2026-12-27T02:31:13Z,2026-12-25T05:43:03Z
 nsgo-dev/nsgo,5819,test(windows): stabilize WASAPI position poller startup,closed,2026-12-25T17:31:20Z,2026-12-24T08:55:54Z
 nsgo-dev/nsgo,5818,fix(layout): clamp leaf content size to min and max sizes,merged,2026-12-26T12:28:36Z,2026-12-24T08:55:51Z
 nsgo-dev/nsgo,5817,fix(wgsl): lower select on f32 vectors per component,merged,2026-12-24T16:52:21Z,2026-12-24T08:55:48Z
@@ -29,8 +31,8 @@ nsgo-dev/nsgo,5815,fix(android): gate clip path bytes on runtime feature,merged,
 stencil-hq/tern,653,fix(wayland): recognize wheel steps without an axis source,merged,2026-12-24T04:11:19Z,2026-12-24T02:36:11Z
 stencil-hq/tern,652,fix(tern-surface): keep the Bash preview still while the active line is visible,merged,2026-12-24T04:11:19Z,2026-12-24T02:36:08Z
 stencil-hq/tern,651,fix(tern-surface): keep the default ACP approval visible with long labels,merged,2026-12-24T04:11:19Z,2026-12-24T02:36:05Z
-stencil-hq/tern,535,fix(daemon): passed the Linux desktop session to local panes,open,2026-12-23T05:36:04Z,2026-12-23T05:36:04Z
-stencil-hq/tern,534,fix(termview): drew OSC 66 text at its requested size and alignment,open,2026-12-23T05:36:00Z,2026-12-23T05:36:00Z
+stencil-hq/tern,535,fix(daemon): passed the Linux desktop session to local panes,closed,2026-12-27T02:45:22Z,2026-12-23T05:36:04Z
+stencil-hq/tern,534,fix(termview): drew OSC 66 text at its requested size and alignment,closed,2026-12-27T02:45:26Z,2026-12-23T05:36:00Z
 stencil-hq/tern,533,fix(account): shared the Stencil sign-in across desktop windows,merged,2026-12-24T04:48:59Z,2026-12-23T05:35:56Z
 stencil-hq/tern,377,fix(files): refresh Git marks after external changes on Linux,merged,2026-12-22T22:59:56Z,2026-12-22T04:49:20Z
 stencil-hq/tern,376,fix(plugins): keep typed awaitables usable in luau-lsp,merged,2026-12-22T22:59:56Z,2026-12-22T04:49:17Z
@@ -44,7 +46,7 @@ stencil-hq/tern,171,fix(tern): reveal command output across inline chats,merged,
 stencil-hq/tern,170,fix(tern): keep remote POSIX paths intact on Windows,merged,2026-12-22T22:59:56Z,2026-12-21T03:59:18Z
 stencil-hq/tern,81,fix(cli): preserve program arguments when the configured shell is cmd.exe,merged,2026-12-20T21:34:28Z,2026-12-20T16:17:18Z
 stencil-hq/tern,80,fix(gfx): avoid the first Metal archive crash on M4 and macOS 15.2,merged,2026-12-24T04:48:59Z,2026-12-20T16:12:01Z
-stencil-hq/tern,79,fix(macos): stop submitting Metal work after a GPU timeout,open,2026-12-20T16:11:58Z,2026-12-20T16:11:58Z
+stencil-hq/tern,79,fix(macos): stop submitting Metal work after a GPU timeout,closed,2026-12-27T03:20:18Z,2026-12-20T16:11:58Z
 stencil-hq/tern,16,fix(git): keep linked worktree changes in sync,merged,2026-12-20T15:04:31Z,2026-12-20T07:49:32Z
 nsgo-dev/nsgo,4981,fix(linux): resolve update dependencies and report missing authorization,closed,2026-12-18T17:45:55Z,2026-12-18T16:34:44Z
 nsgo-dev/nsgo,4980,fix(macos): let the updater read manifests without media services,merged,2026-12-18T18:42:55Z,2026-12-18T16:34:42Z
