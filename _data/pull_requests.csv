@@ -1,4 +1,24 @@
 repo,number,title,state,date,created
+stencil-hq/tern,1670,"fix(text): joined arabic in the editor, previews and terminal",open,2026-12-28T05:44:51Z,2026-12-28T05:44:51Z
+stencil-hq/tern,1668,fix(tern): kept chrome text readable on see-through windows,open,2026-12-28T05:44:48Z,2026-12-28T05:44:48Z
+stencil-hq/tern,1667,fix(ui): delivered hardware keys to plugin blocks on touch clients,open,2026-12-28T05:44:45Z,2026-12-28T05:44:45Z
+stencil-hq/tern,1666,fix(surface): kept narrow doc drafts above the keyboard,open,2026-12-28T05:44:42Z,2026-12-28T05:44:42Z
+stencil-hq/tern,1665,fix(terminal): preserved input order after clipboard paste,open,2026-12-28T05:44:39Z,2026-12-28T05:44:39Z
+stencil-hq/tern,1664,fix(mobile): kept the keyboard up while a finger scrolls a chat,open,2026-12-28T05:44:36Z,2026-12-28T05:44:36Z
+stencil-hq/tern,1663,fix(phone): kept spelling replacements in text after the suggestion tap,open,2026-12-28T05:44:33Z,2026-12-28T05:44:33Z
+stencil-hq/tern,1662,fix(phone): kept taps on the + menu from the message field under it,open,2026-12-28T05:44:30Z,2026-12-28T05:44:30Z
+stencil-hq/tern,1661,fix(gfx): redrew fragments whole after skipped effects and reset stale MSAA shadows,open,2026-12-28T05:44:27Z,2026-12-28T05:44:27Z
+stencil-hq/tern,1660,fix(tern): restored browser pip edge resizing,open,2026-12-28T05:44:24Z,2026-12-28T05:44:24Z
+nsgo-dev/nsgo,6832,fix(cli): write install scripts only for built systems,open,2026-12-28T02:27:45Z,2026-12-28T02:27:45Z
+nsgo-dev/nsgo,6831,fix(miniprogram): keep hit slop when a view clips itself,open,2026-12-28T02:27:42Z,2026-12-28T02:27:42Z
+nsgo-dev/nsgo,6830,fix(macos): stop the wheel test's frame clock watcher,open,2026-12-28T02:27:39Z,2026-12-28T02:27:39Z
+nsgo-dev/nsgo,6829,feat(base): forward accessibility actions from Button,open,2026-12-28T02:27:36Z,2026-12-28T02:27:36Z
+nsgo-dev/nsgo,6828,fix(linux): do not abort without an EGL vendor driver,open,2026-12-28T02:25:27Z,2026-12-28T02:25:27Z
+nsgo-dev/nsgo,6827,feat(windows): remove cache paths on uninstall,open,2026-12-28T02:25:25Z,2026-12-28T02:25:25Z
+nsgo-dev/nsgo,6826,fix(macos): draw opaque conic gradients opaque,open,2026-12-28T02:25:22Z,2026-12-28T02:25:22Z
+nsgo-dev/nsgo,6825,"fix(windows,linux): map text selection through transforms and buttons",open,2026-12-28T02:25:19Z,2026-12-28T02:25:19Z
+nsgo-dev/nsgo,6824,fix(macos): quit and restart with an alert open,open,2026-12-28T02:25:16Z,2026-12-28T02:25:16Z
+nsgo-dev/nsgo,6823,fix(android): compile orderAccessibilityChildren against a View,open,2026-12-28T02:25:13Z,2026-12-28T02:25:13Z
 nsgo-dev/nsgo,6591,fix(core): preserve damaged storage copies and report damage,open,2026-12-27T08:12:42Z,2026-12-27T08:12:42Z
 nsgo-dev/nsgo,6590,"feat(base,ui): add pull to refresh to List",open,2026-12-27T08:12:36Z,2026-12-27T08:12:36Z
 nsgo-dev/nsgo,6589,fix(nsgotest): keep the macOS Scroll delta whole,open,2026-12-27T08:12:33Z,2026-12-27T08:12:33Z
