@@ -1,9 +1,9 @@
 repo,number,title,state,date,created
-nsgo-dev/nsgo,7397,fix(base): focus an opening sheet and keep Tab inside,open,2026-12-30T05:52:50Z,2026-12-30T05:52:50Z
-nsgo-dev/nsgo,7396,fix(macos): report enabled system shortcuts as hot keys taken,open,2026-12-30T05:52:46Z,2026-12-30T05:52:46Z
-nsgo-dev/nsgo,7395,fix(core): resolve theme reads within the scope's subtree,open,2026-12-30T05:52:42Z,2026-12-30T05:52:42Z
-nsgo-dev/nsgo,7394,fix(core): finish layouts past the round limit on later frames,open,2026-12-30T05:52:38Z,2026-12-30T05:52:38Z
-nsgo-dev/nsgo,7393,fix(core): honor reduced motion in StartAnimation,open,2026-12-30T05:52:35Z,2026-12-30T05:52:35Z
+nsgo-dev/nsgo,7397,fix(base): focus an opening sheet and keep Tab inside,merged,2026-12-30T11:56:15Z,2026-12-30T05:52:50Z
+nsgo-dev/nsgo,7396,fix(macos): report enabled system shortcuts as hot keys taken,merged,2026-12-30T12:02:53Z,2026-12-30T05:52:46Z
+nsgo-dev/nsgo,7395,fix(core): resolve theme reads within the scope's subtree,merged,2026-12-30T12:09:24Z,2026-12-30T05:52:42Z
+nsgo-dev/nsgo,7394,fix(core): finish layouts past the round limit on later frames,merged,2026-12-30T12:08:15Z,2026-12-30T05:52:38Z
+nsgo-dev/nsgo,7393,fix(core): honor reduced motion in StartAnimation,merged,2026-12-30T12:11:14Z,2026-12-30T05:52:35Z
 stencil-hq/tern,1670,"fix(text): joined arabic in the editor, previews and terminal",open,2026-12-28T05:44:51Z,2026-12-28T05:44:51Z
 stencil-hq/tern,1668,fix(tern): kept chrome text readable on see-through windows,open,2026-12-28T05:44:48Z,2026-12-28T05:44:48Z
 stencil-hq/tern,1667,fix(ui): delivered hardware keys to plugin blocks on touch clients,open,2026-12-28T05:44:45Z,2026-12-28T05:44:45Z
