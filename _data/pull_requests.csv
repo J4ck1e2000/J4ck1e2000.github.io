@@ -3,22 +3,22 @@ stencil-hq/tern,2108,fix(platform): pace Linux Wayland browser pages at the disp
 stencil-hq/tern,2107,fix(browser): tell users to sign in again when the web engine changes,open,2026-12-31T02:17:29Z,2026-12-31T02:17:29Z
 stencil-hq/tern,2106,fix(platform): keep browser pages aligned in Windows side-by-side splits,open,2026-12-31T02:17:29Z,2026-12-31T02:17:29Z
 stencil-hq/tern,2105,fix(webview): avoid black disc in small rounded iOS browser views,open,2026-12-31T02:17:29Z,2026-12-31T02:17:29Z
-stencil-hq/tern,2104,fix(window): retry Linux startup with the CPU renderer when no GPU adapter runs,open,2026-12-31T02:17:17Z,2026-12-31T02:17:17Z
+stencil-hq/tern,2104,fix(window): retry Linux startup with the CPU renderer when no GPU adapter runs,merged,2026-12-31T06:56:54Z,2026-12-31T02:17:17Z
 nsgo-dev/nsgo,7397,fix(base): focus an opening sheet and keep Tab inside,merged,2026-12-30T11:56:15Z,2026-12-30T05:52:50Z
 nsgo-dev/nsgo,7396,fix(macos): report enabled system shortcuts as hot keys taken,merged,2026-12-30T12:02:53Z,2026-12-30T05:52:46Z
 nsgo-dev/nsgo,7395,fix(core): resolve theme reads within the scope's subtree,merged,2026-12-30T12:09:24Z,2026-12-30T05:52:42Z
 nsgo-dev/nsgo,7394,fix(core): finish layouts past the round limit on later frames,merged,2026-12-30T12:08:15Z,2026-12-30T05:52:38Z
 nsgo-dev/nsgo,7393,fix(core): honor reduced motion in StartAnimation,merged,2026-12-30T12:11:14Z,2026-12-30T05:52:35Z
 stencil-hq/tern,1670,"fix(text): joined arabic in the editor, previews and terminal",open,2026-12-28T05:44:51Z,2026-12-28T05:44:51Z
-stencil-hq/tern,1668,fix(tern): kept chrome text readable on see-through windows,open,2026-12-28T05:44:48Z,2026-12-28T05:44:48Z
-stencil-hq/tern,1667,fix(ui): delivered hardware keys to plugin blocks on touch clients,open,2026-12-28T05:44:45Z,2026-12-28T05:44:45Z
-stencil-hq/tern,1666,fix(surface): kept narrow doc drafts above the keyboard,open,2026-12-28T05:44:42Z,2026-12-28T05:44:42Z
-stencil-hq/tern,1665,fix(terminal): preserved input order after clipboard paste,open,2026-12-28T05:44:39Z,2026-12-28T05:44:39Z
-stencil-hq/tern,1664,fix(mobile): kept the keyboard up while a finger scrolls a chat,open,2026-12-28T05:44:36Z,2026-12-28T05:44:36Z
+stencil-hq/tern,1668,fix(tern): kept chrome text readable on see-through windows,merged,2026-12-31T09:53:04Z,2026-12-28T05:44:48Z
+stencil-hq/tern,1667,fix(ui): delivered hardware keys to plugin blocks on touch clients,merged,2026-12-31T06:56:56Z,2026-12-28T05:44:45Z
+stencil-hq/tern,1666,fix(surface): kept narrow doc drafts above the keyboard,merged,2026-12-31T06:56:56Z,2026-12-28T05:44:42Z
+stencil-hq/tern,1665,fix(terminal): preserved input order after clipboard paste,merged,2026-12-31T06:56:56Z,2026-12-28T05:44:39Z
+stencil-hq/tern,1664,fix(mobile): kept the keyboard up while a finger scrolls a chat,merged,2026-12-31T06:56:56Z,2026-12-28T05:44:36Z
 stencil-hq/tern,1663,fix(phone): kept spelling replacements in text after the suggestion tap,open,2026-12-28T05:44:33Z,2026-12-28T05:44:33Z
-stencil-hq/tern,1662,fix(phone): kept taps on the + menu from the message field under it,open,2026-12-28T05:44:30Z,2026-12-28T05:44:30Z
+stencil-hq/tern,1662,fix(phone): kept taps on the + menu from the message field under it,merged,2026-12-31T06:56:56Z,2026-12-28T05:44:30Z
 stencil-hq/tern,1661,fix(gfx): redrew fragments whole after skipped effects and reset stale MSAA shadows,open,2026-12-28T05:44:27Z,2026-12-28T05:44:27Z
-stencil-hq/tern,1660,fix(tern): restored browser pip edge resizing,open,2026-12-28T05:44:24Z,2026-12-28T05:44:24Z
+stencil-hq/tern,1660,fix(tern): restored browser pip edge resizing,merged,2026-12-31T06:56:56Z,2026-12-28T05:44:24Z
 nsgo-dev/nsgo,6832,fix(cli): write install scripts only for built systems,merged,2026-12-29T10:21:37Z,2026-12-28T02:27:45Z
 nsgo-dev/nsgo,6831,fix(miniprogram): keep hit slop when a view clips itself,closed,2026-12-29T10:28:52Z,2026-12-28T02:27:42Z
 nsgo-dev/nsgo,6830,fix(macos): stop the wheel test's frame clock watcher,merged,2026-12-29T10:19:12Z,2026-12-28T02:27:39Z
@@ -59,7 +59,7 @@ stencil-hq/tern,824,fix(ui): committed IME composition when a field loses focus,
 stencil-hq/tern,823,fix(tern): showed an approval arriving in the focused chat,merged,2026-12-26T23:55:15Z,2026-12-25T05:43:19Z
 stencil-hq/tern,822,fix(mac): exposed the macOS window root as a group,merged,2026-12-27T02:31:13Z,2026-12-25T05:43:16Z
 stencil-hq/tern,821,test(term): covered OSC 8 file links under mouse reporting,open,2026-12-25T05:43:13Z,2026-12-25T05:43:13Z
-stencil-hq/tern,820,fix(mac): kept screen cursor discovery out of Launch Services,open,2026-12-25T05:43:10Z,2026-12-25T05:43:10Z
+stencil-hq/tern,820,fix(mac): kept screen cursor discovery out of Launch Services,merged,2026-12-31T06:56:57Z,2026-12-25T05:43:10Z
 stencil-hq/tern,819,fix(daemon): replayed unacknowledged input after a reconnect,closed,2026-12-27T02:44:52Z,2026-12-25T05:43:06Z
 stencil-hq/tern,818,fix(tern): kept the composer folder chip beside directory views,merged,2026-12-27T02:31:13Z,2026-12-25T05:43:03Z
 nsgo-dev/nsgo,5819,test(windows): stabilize WASAPI position poller startup,closed,2026-12-25T17:31:20Z,2026-12-24T08:55:54Z
