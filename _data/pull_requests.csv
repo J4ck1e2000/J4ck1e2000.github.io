@@ -1,4 +1,8 @@
 repo,number,title,state,date,created
+nsgo-dev/nsgo,7724,fix(android): open own App Links in browser from OpenURL,open,2027-01-01T16:12:34Z,2027-01-01T16:12:34Z
+nsgo-dev/nsgo,7723,feat(cli): allow paths in app_links,open,2027-01-01T16:12:30Z,2027-01-01T16:12:30Z
+nsgo-dev/nsgo,7722,fix(ui): give IconButtonGhost a 44-point touch target,open,2027-01-01T16:12:26Z,2027-01-01T16:12:26Z
+nsgo-dev/nsgo,7721,fix(core): resync controlled system controls after change,open,2027-01-01T16:12:22Z,2027-01-01T16:12:22Z
 stencil-hq/tern,2108,fix(platform): pace Linux Wayland browser pages at the display refresh rate,open,2026-12-31T02:17:29Z,2026-12-31T02:17:29Z
 stencil-hq/tern,2107,fix(browser): tell users to sign in again when the web engine changes,open,2026-12-31T02:17:29Z,2026-12-31T02:17:29Z
 stencil-hq/tern,2106,fix(platform): keep browser pages aligned in Windows side-by-side splits,open,2026-12-31T02:17:29Z,2026-12-31T02:17:29Z
