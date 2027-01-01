@@ -132,7 +132,7 @@ nsgo-dev/nsgo,4227,test(terminal): guard Linux drags against spurious focus repo
 nsgo-dev/nsgo,4226,fix(android): deliver control batches to the detached primary view,merged,2026-12-13T13:40:56Z,2026-12-12T04:14:21Z
 nsgo-dev/nsgo,4225,fix(windows): preserve controlled input values through IME caret updates,merged,2026-12-13T13:19:16Z,2026-12-12T04:14:19Z
 charmbracelet/crush,4616,feat(agent): support a task subagent model allowlist,open,2026-12-11T15:28:34Z,2026-12-11T15:28:34Z
-charmbracelet/crush,4615,fix(tui): allow external draft editing during agent runs,open,2026-12-11T15:28:14Z,2026-12-11T15:28:14Z
+charmbracelet/crush,4615,fix(tui): allow external draft editing during agent runs,closed,2027-01-01T00:25:31Z,2026-12-11T15:28:14Z
 charmbracelet/crush,4614,feat(run): add invocation-scoped no-tools mode,open,2026-12-11T15:28:11Z,2026-12-11T15:28:11Z
 charmbracelet/crush,4613,fix(lsp): honor configured language server command aliases,open,2026-12-11T15:28:08Z,2026-12-11T15:28:08Z
 charmbracelet/crush,4612,fix(agent): stop replaying streams interrupted during tool calls,open,2026-12-11T15:28:05Z,2026-12-11T15:28:05Z
